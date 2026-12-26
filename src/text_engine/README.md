@@ -245,8 +245,3 @@ zero-shot when its held-out F1 is within a predeclared acceptable difference and
 reviewed BERTopic discoveries offer little useful additional coverage. Runtime
 figures distinguish cold model loading from scoring/fitting, which are different
 workloads rather than directly equivalent throughput measurements.
-
-References: [zero-shot multi-label classification](https://huggingface.co/docs/inference-providers/main/tasks/zero-shot-classification),
-[zero-shot model card](https://huggingface.co/MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli),
-[BERTopic topic distributions](https://maartengr.github.io/BERTopic/getting_started/distribution/distribution.html),
-[multilingual sentence embedding model](https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2).

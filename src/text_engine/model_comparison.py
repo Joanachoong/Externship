@@ -410,6 +410,65 @@ def compare_theme_models(df, *, columns=TEXT_COLUMNS, themes=None,
             'gold_metrics': metrics, 'metadata': metadata, 'topic_model': model}
 
 
+def compare_theme_models_by_column(df, *, columns=TEXT_COLUMNS, themes=None, **kwargs):
+    """Fit an independent semantic/topic model for every review column.
+
+    Unlike ``compare_theme_models``, this function never pools fields into one
+    BERTopic context. Topic IDs and distributions are local to each column;
+    callers should use the returned ``by_column`` mapping when comparing them.
+    """
+    import pandas as pd
+
+    if not columns:
+        raise ValueError('columns must contain at least one review field')
+    missing = set(columns) - set(df.columns)
+    if missing:
+        raise KeyError(f'Missing review columns: {sorted(missing)}')
+
+    results = {}
+    for column in columns:
+        results[column] = compare_theme_models(
+            df, columns=(column,), themes=themes, **kwargs)
+
+    distribution = pd.concat(
+        [result['theme_distribution'] for result in results.values()],
+        ignore_index=True)
+    coverage = pd.concat(
+        [result['coverage'] for result in results.values()],
+        ignore_index=True)
+    topic_alignment = pd.concat(
+        [result['topic_alignment'].assign(column=column)
+         for column, result in results.items()],
+        ignore_index=True)
+    comparison = (
+        coverage.pivot_table(
+            index='column',
+            columns='method',
+            values=['n_documents', 'unlabeled', 'mean_labels'],
+            aggfunc='first')
+        .reset_index()
+    )
+    comparison.columns = [
+        '_'.join(str(part) for part in name if str(part) != '').rstrip('_')
+        if isinstance(name, tuple) else name
+        for name in comparison.columns
+    ]
+    metadata = {
+        'columns': list(columns),
+        'independent_models': True,
+        'n_columns': len(columns),
+        'results': {column: result['metadata'] for column, result in results.items()},
+    }
+    return {
+        'by_column': results,
+        'theme_distribution': distribution,
+        'coverage': coverage,
+        'topic_alignment': topic_alignment,
+        'column_comparison': comparison,
+        'metadata': metadata,
+    }
+
+
 def apply_topic_mapping(result, mapping, gold=None):
     """Recompute agreement and coverage after human mapping, without model reruns.
 
