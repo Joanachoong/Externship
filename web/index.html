@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8f5">
+  <meta name="description" content="An exploration of Amazon fulfillment center employee experiences through public Glassdoor reviews, theme discovery, and sentiment analysis.">
+  <meta property="og:title" content="Amazon Externship — Glassdoor Review Analysis">
+  <meta property="og:description" content="Behind the ratings. Explore workplace themes and sentiment across Amazon employee reviews from 2024–2025.">
+  <meta property="og:type" content="website">
+  <title>Amazon Externship — Glassdoor Review Analysis</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to findings</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="Amazon Externship home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>amazon<span class="brand-subtitle">EXTERNSHIP</span></span>
+      </a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#about">The project</a><a href="#themes">Themes</a><a href="#sentiment">Sentiment</a><a href="#next">What’s next</a>
+      </nav>
+      <a class="header-cta" href="#themes">Explore the findings <span aria-hidden="true">↗</span></a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation"><span></span><span></span></button>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="#about">The project</a><a href="#themes">Themes</a><a href="#sentiment">Sentiment</a><a href="#next">What’s next</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> PEOPLE. WORK. PERSPECTIVE.</p>
+        <h1 id="hero-title">Amazon Glassdoor<br><em>Review Analysis.</em></h1>
+        <p class="hero-description">This project analyzes employee reviews of Amazon fulfillment centers using ratings, review text, theme classification, and sentiment analysis.</p>
+        <a class="button button-dark" href="#themes">Go beyond the ratings <span aria-hidden="true">↗</span></a>
+        <div class="hero-meta"><span class="small-rule"></span><span>EMPLOYEE EXPERIENCE RESEARCH</span><span class="meta-dot">·</span><span>2024–2025</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Sentiment snapshot from Glassdoor reviews">
+        <div class="visual-grid" aria-hidden="true"></div>
+        <div class="visual-topline"><span class="tiny-label">A CLOSER LOOK AT WORK</span><span class="visual-symbol" aria-hidden="true">↗</span></div>
+        <div class="parcel-scene" aria-hidden="true">
+          <svg viewBox="0 0 400 200" fill="none">
+            <path d="M14 158 197 54l189 101-183 105Z" fill="#25463e"/>
+            <path d="m69 87 87-49 87 47-87 50Z" fill="#f1a452"/><path d="m69 87 87 48v61l-87-48Z" fill="#d78539"/><path d="m156 135 87-50v61l-87 50Z" fill="#ba682d"/>
+            <path d="m111 63 87 47 18-10-87-47Z" fill="#ffd59a"/><path d="m198 110 18-10v29l-18 10Z" fill="#edb96e"/>
+            <path d="m235 119 48-27 49 26-48 28Z" fill="#f3cd91"/><path d="m235 119 49 27v36l-49-27Z" fill="#ddb478"/><path d="m284 146 48-28v36l-48 28Z" fill="#be9157"/>
+            <path d="m257 106 49 27 10-6-49-27Z" fill="#fae6c6"/><path d="m306 133 10-6v16l-10 6Z" fill="#edd4ac"/>
+            <path d="m81 161 30 17m-30-9 20 12" stroke="#f2c185" stroke-width="2"/>
+            <path d="M265 55h62m-62 10h38" stroke="#6e8b7f" stroke-width="2"/><circle cx="251" cy="54" r="4" fill="#f1a452"/>
+            <path d="M33 62h27M46.5 48.5v27M345 89h18m-9-9v18" stroke="#5b7c70" stroke-width="1.5"/>
+            <path d="m174 149 22-13v15l-22 13Z" stroke="#f0b275" stroke-width="1.3"/>
+          </svg>
+          <span class="scene-tag tag-top">Workplace experiences</span>
+          <span class="scene-tag tag-bottom"><span class="status-dot"></span> Behind every review, a perspective.</span>
+        </div>
+        <div class="snapshot-head"><span>SENTIMENT SNAPSHOT</span><span>Glassdoor</span></div>
+        <div class="snapshot-stats">
+          <a href="#sentiment" class="snapshot-stat"><span class="snapshot-number" id="hero-positive">63.8<span>%</span></span><span><i class="legend-dot positive"></i> of pros are positive</span><div class="snapshot-track"><span id="hero-positive-bar" style="width:63.8%"></span></div></a>
+          <a href="#sentiment" class="snapshot-stat"><span class="snapshot-number" id="hero-negative">68.5<span>%</span></span><span><i class="legend-dot negative"></i> of cons are negative</span><div class="snapshot-track negative-track"><span id="hero-negative-bar" style="width:68.5%"></span></div></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about" aria-labelledby="about-title">
+      <div class="container about-inner">
+        <div><p class="eyebrow muted">01 / THE DATA</p><h2 id="about-title">Public voices.<br>Workplace perspectives.</h2></div>
+        <div class="about-description"><p>Public Glassdoor employee reviews from <strong>2024–2025</strong>, supported by YouTube videos about Amazon warehouse experiences.</p><div class="source-tags"><span><i class="source-icon glassdoor-icon" aria-hidden="true">g</i> Glassdoor</span><span><i class="source-icon youtube-icon" aria-hidden="true">▶</i> YouTube</span><span class="date-tag" id="date-range">NOV 2024 — OCT 2025</span></div><p class="caption">The charts below explore Glassdoor reviews. YouTube provides qualitative context.</p></div>
+      </div>
+    </section>
+
+    <section class="pipeline-section container" aria-labelledby="pipeline-title">
+      <div class="section-topline"><p class="eyebrow muted">THE APPROACH</p><h2 class="compact-heading" id="pipeline-title">From employee voices to patterns.</h2></div>
+      <ol class="pipeline">
+        <li><span class="step-index">01</span><div class="pipeline-icon" aria-hidden="true">⌁</div><h3>Public sources</h3><p>Reviews & warehouse experiences</p></li>
+        <li><span class="step-index">02</span><div class="pipeline-icon" aria-hidden="true">≡</div><h3>Prepare the data</h3><p>Clean text & organize review fields</p></li>
+        <li><span class="step-index">03</span><div class="pipeline-icon" aria-hidden="true">◈</div><h3>Find the patterns</h3><p>Keywords, topics & sentiment</p></li>
+        <li><span class="step-index">04</span><div class="pipeline-icon" aria-hidden="true">▥</div><h3>Explore the results</h3><p>Compare themes & perspectives</p></li>
+      </ol>
+      <details class="method-details"><summary>Inside the analysis <span aria-hidden="true">+</span></summary><div class="method-grid"><div><h4>Text preparation</h4><p>Keyword analysis uses normalized, stemmed text. Transformer models retain natural wording and negation.</p></div><div><h4>Theme discovery</h4><p>BERTopic groups multilingual sentence embeddings using UMAP and HDBSCAN. Zero-shot scores nine supplied theme descriptions.</p></div><div><h4>Sentiment</h4><p>Cardiff’s multilingual XLM-RoBERTa model labels each field positive, neutral, or negative. The current run uses the first 512 characters.</p></div></div></details>
+    </section>
+
+    <section class="ratings-section container" id="ratings" aria-labelledby="ratings-title">
+      <div class="ratings-intro"><p class="eyebrow muted">02 / THE RATINGS</p><h2 id="ratings-title">The overall picture.</h2><p class="section-description">A single rating tells only part of the story.</p><div class="overall-rating"><span id="overall-mean">—</span><span><span class="rating-stars" aria-hidden="true">★★★★★</span><span>average overall rating / 5</span></span></div></div>
+      <div class="ratings-panel"><div class="rating-panel-head"><span>EMPLOYEE RATINGS</span><span>AVERAGE / 5</span></div><div id="ratings-chart" class="ratings-chart" aria-label="Average ratings by category"></div><p class="caption">Unrated and missing responses are excluded from each average.</p></div>
+    </section>
+
+    <section class="themes-section" id="themes" aria-labelledby="themes-title">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow muted">03 / THE THEMES</p><h2 id="themes-title">What employees<br><em>talk about.</em></h2></div><p class="section-description">Explore the topics that surface across<br class="desktop-only"> different parts of a review.</p></div>
+        <div class="themes-layout">
+          <div class="chart-card">
+            <div class="chart-toolbar"><div class="field-tabs" id="theme-tabs" role="tablist" aria-label="Review field for theme distribution"><button id="theme-tab-review_pros" role="tab" aria-selected="true" aria-controls="theme-panel" data-field="review_pros" tabindex="0">Pros</button><button id="theme-tab-review_cons" role="tab" aria-selected="false" aria-controls="theme-panel" data-field="review_cons" tabindex="-1">Cons</button><button id="theme-tab-summary" role="tab" aria-selected="false" aria-controls="theme-panel" data-field="summary" tabindex="-1">Summary</button><button id="theme-tab-advice_to_management" role="tab" aria-selected="false" aria-controls="theme-panel" data-field="advice_to_management" tabindex="-1">Advice</button></div></div>
+            <div id="theme-panel" role="tabpanel" aria-labelledby="theme-tab-review_pros" tabindex="0">
+              <div class="chart-subhead"><div><h3>Theme distribution</h3><p id="theme-sample" class="caption">Loading saved results…</p></div><label class="select-wrap"><span class="sr-only">Classification method</span><select id="theme-method"><option value="keyword">Keyword baseline</option><option value="zero_shot">Zero-shot</option><option value="bertopic_mapped">BERTopic · mapped</option></select></label></div>
+              <div class="chart-axis" aria-hidden="true"><span></span><div><span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></div><span></span></div>
+              <div id="theme-chart" class="theme-chart" aria-label="Theme distribution"></div>
+              <div class="chart-footnote"><span class="mini-square"></span><span id="theme-note">Share of nonblank entries mentioning each theme. An entry can have several themes.</span></div>
+            </div>
+          </div>
+          <aside class="topics-aside" aria-labelledby="topics-title"><div class="topic-heading"><span class="eyebrow muted">BEYOND THE DICTIONARY</span><span class="sparkle" aria-hidden="true">✳</span></div><h3 id="topics-title">Inside the<br>discovered topics.</h3><p class="topics-description">Groups suggested by BERTopic, fitted separately for each review field.</p><div id="topic-list" class="topic-list"></div><details class="more-topics" id="more-topics"><summary>More topic groups <span aria-hidden="true">↗</span></summary><div id="more-topic-list"></div></details><p class="caption topic-caption">Names summarize automatic keyword groups. Groups may overlap or contain mixed subjects.</p></aside>
+        </div>
+        <details class="method-details theme-method-details"><summary>How to read these results <span aria-hidden="true">+</span></summary><div class="method-grid"><div><h4>Counts, not word frequency</h4><p>Each field counts once per assigned theme. Repeating a word does not increase its theme count. Multi-label percentages can total more than 100%.</p></div><div><h4>Different methods</h4><p>The keyword baseline matches a dictionary. Zero-shot uses a 0.5 relevance cutoff. BERTopic topics use a 0.1 weight cutoff and a provisional mapping to the nine themes.</p></div><div><h4>Different questions</h4><p>A theme says what a field discusses, not how positively it discusses it. More assignments do not establish higher accuracy. Unmatched entries remain in the denominator.</p></div></div></details>
+      </div>
+    </section>
+
+    <section class="focus-section container" aria-labelledby="focus-title">
+      <div class="focus-intro"><p class="eyebrow muted">A FOCUSED LOOK</p><h2 id="focus-title">Specific concerns.<br>Closer attention.</h2><p class="caption">Keyword matches across all four review fields.</p></div>
+      <article class="focus-card"><span class="focus-icon" aria-hidden="true">⚑</span><div><h3>Workplace politics</h3><p>Favoritism, unequal treatment, and retaliation.</p><span class="focus-count" id="politics-count">Loading…</span></div><button type="button" class="circle-button" data-focus-theme="workplace_politics" aria-label="Explore workplace politics in cons">↗</button></article>
+      <article class="focus-card"><span class="focus-icon" aria-hidden="true">◷</span><div><h3>Bathroom access</h3><p>Restroom breaks, access, and restrictions.</p><span class="focus-count" id="bathroom-count">Loading…</span></div><button type="button" class="circle-button" data-focus-theme="bathroom_access" aria-label="Explore bathroom access in cons">↗</button></article>
+    </section>
+
+    <section class="sentiment-section container" id="sentiment" aria-labelledby="sentiment-title">
+      <div class="section-heading"><div><p class="eyebrow muted">04 / THE SENTIMENT</p><h2 id="sentiment-title">How the experience<br><em>feels.</em></h2></div><div class="sentiment-legend" aria-label="Sentiment colors"><span><i class="legend-dot positive"></i> Positive</span><span><i class="legend-dot neutral"></i> Neutral</span><span><i class="legend-dot negative"></i> Negative</span></div></div>
+      <div class="sentiment-card"><div class="sentiment-card-top"><h3>Four fields. Different perspectives.</h3><span class="subtle-tag">GLASSDOOR RESULTS</span></div><div id="sentiment-chart" class="sentiment-chart"></div><div class="sentiment-card-bottom"><p class="caption">Percentages exclude missing text. Each label describes the whole field.</p><button type="button" class="text-button" id="counts-toggle" aria-expanded="false" aria-controls="sentiment-counts">View exact counts <span aria-hidden="true">↗</span></button></div><div id="sentiment-counts" class="counts-panel" hidden></div></div>
+      <div class="sentiment-notes"><p><span class="note-number">01</span> Pros lean positive; cons lean negative.</p><p><span class="note-number">02</span> Advice reflects the smaller group who provided it.</p><p><span class="note-number">03</span> Mixed opinions can share a single sentiment label.</p></div>
+    </section>
+
+    <section class="next-section" id="next" aria-labelledby="next-title"><div class="container"><div class="section-heading"><div><p class="eyebrow muted">05 / WHAT’S NEXT</p><h2 id="next-title">There’s more<br>to understand.</h2></div><p class="section-description">Three ways to build on<br class="desktop-only"> the current analysis.</p></div><div class="improvement-grid"><article><span class="improvement-number">01 /</span><span class="improvement-symbol" aria-hidden="true">↔</span><h3>Read the full story.</h3><p>Extend sentiment analysis beyond the current 512-character cutoff.</p><span class="improvement-label">FULL-TEXT SENTIMENT</span></article><article><span class="improvement-number">02 /</span><span class="improvement-symbol" aria-hidden="true">◐</span><h3>Separate the opinions.</h3><p>Distinguish praise for pay from criticism of management within the same review.</p><span class="improvement-label">THEME-SPECIFIC SENTIMENT</span></article><article><span class="improvement-number">03 /</span><span class="improvement-symbol" aria-hidden="true">⇄</span><h3>Connect the sources.</h3><p>Bring YouTube findings into the updated pipeline to compare workplace experiences.</p><span class="improvement-label">CROSS-SOURCE COMPARISON</span></article></div></div></section>
+
+    <div id="data-error" class="container data-error" role="alert" hidden><strong>The saved results couldn’t be loaded.</strong><p>Refresh the page or try again later.</p><button type="button" id="retry-data" class="button button-dark">Try again ↗</button></div>
+    <noscript><div class="container noscript-note">Enable JavaScript to explore the interactive charts. The source description and analysis approach are available above.</div></noscript>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-top"><a class="brand" href="#"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>amazon<span class="brand-subtitle">EXTERNSHIP</span></span></a><span class="footer-project">Employee voices. A closer look.</span><a href="./data/analysis.json" download="amazon-externship-analysis.json" class="download-link">Download chart data <span aria-hidden="true">↓</span></a></div><div class="container footer-bottom"><p>Publicly reported experiences from 2024–2025. Findings describe this sample.</p><a href="#main">Back to top ↑</a></div></footer>
+  <div id="chart-tooltip" class="chart-tooltip" role="tooltip" hidden></div>
+</body>
+</html>

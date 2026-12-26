@@ -1,0 +1,1457 @@
+{
+  "meta": {
+    "title": "Amazon Glassdoor Review Analysis",
+    "reviewCount": 127,
+    "period": {
+      "start": "2024-11-18",
+      "end": "2025-10-23",
+      "years": {
+        "2024": 29,
+        "2025": 98
+      }
+    },
+    "sources": [
+      "Public Glassdoor reviews",
+      "YouTube warehouse experience videos"
+    ],
+    "chartScope": "Glassdoor",
+    "topicModelScope": "independent_by_column",
+    "sentimentModel": "cardiffnlp/twitter-xlm-roberta-base-sentiment",
+    "zeroShotModel": "MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli",
+    "embeddingModel": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "thresholds": {
+      "zeroShot": 0.5,
+      "topic": 0.1,
+      "mapping": 0.35
+    },
+    "sentimentCharacterLimit": 512,
+    "topicMappingStatus": "provisional",
+    "sourceFiles": [
+      "data/raw/glass_reviews.csv",
+      "data/processed/glassdoor_data_sentiment_with_theme.csv",
+      "src/notebook/glassdoor.ipynb"
+    ],
+    "sourceHashes": {
+      "data/raw/glass_reviews.csv": "40dff36226e73c43ae5e8857ba38707153da4792c28872c235bc4fcdb03ed26c",
+      "data/processed/glassdoor_data_sentiment_with_theme.csv": "33f4869ed9a635e59e61ceb6d1108c90afd24e41c01851f33a486900f41892e2"
+    },
+    "notes": [
+      "Only aggregate results are included; individual review records are not published.",
+      "Topic names are editorial descriptions of automatic keyword groups, not approved theme mappings.",
+      "Dates describe when reviews were posted, not when they were collected."
+    ]
+  },
+  "themes": [
+    {
+      "id": "physical_demand",
+      "title": "Physical demands",
+      "description": "Lifting, standing, physical strain, fatigue, and injury concerns."
+    },
+    {
+      "id": "management",
+      "title": "Management",
+      "description": "Leadership, manager support, communication, and how teams are managed."
+    },
+    {
+      "id": "workplace_politics",
+      "title": "Workplace politics",
+      "description": "Favoritism, unequal treatment, promotion politics, and retaliation."
+    },
+    {
+      "id": "bathroom_access",
+      "title": "Bathroom access",
+      "description": "Restroom access, bathroom breaks, monitoring, and restrictions."
+    },
+    {
+      "id": "work_pace",
+      "title": "Work pace",
+      "description": "Productivity targets, quotas, time pressure, and the speed of work."
+    },
+    {
+      "id": "career_growth",
+      "title": "Career growth",
+      "description": "Learning, promotion opportunities, and career development."
+    },
+    {
+      "id": "pay_benefits",
+      "title": "Pay & benefits",
+      "description": "Pay, wages, insurance, leave benefits, and other compensation."
+    },
+    {
+      "id": "schedule_flexibility",
+      "title": "Scheduling",
+      "description": "Shifts, working hours, overtime, and flexibility."
+    },
+    {
+      "id": "culture_people",
+      "title": "Culture & people",
+      "description": "Coworkers, teamwork, workplace relationships, and respect."
+    }
+  ],
+  "fields": [
+    {
+      "id": "review_pros",
+      "title": "Pros",
+      "available": 127,
+      "missing": 0,
+      "sentiment": {
+        "positive": 81,
+        "neutral": 38,
+        "negative": 8
+      },
+      "topics": [
+        {
+          "id": 0,
+          "title": "Flexible schedules",
+          "keywords": [
+            "schedule",
+            "flexible",
+            "flexible schedule",
+            "hours"
+          ],
+          "originalName": "0_schedule_flexible_flexible schedule_hours",
+          "count": 22
+        },
+        {
+          "id": 1,
+          "title": "Benefits & accommodation",
+          "keywords": [
+            "provide",
+            "like maternity",
+            "maternity",
+            "maternity accommodation"
+          ],
+          "originalName": "1_provide_like maternity_maternity_maternity accommodation",
+          "count": 18
+        },
+        {
+          "id": 4,
+          "title": "Pay & peak-season hours",
+          "keywords": [
+            "peak",
+            "pay good",
+            "long",
+            "hours"
+          ],
+          "originalName": "4_peak_pay good_long_hours",
+          "count": 15
+        },
+        {
+          "id": 2,
+          "title": "Pay & career opportunities",
+          "keywords": [
+            "die",
+            "career",
+            "competitive pay",
+            "competitive"
+          ],
+          "originalName": "2_die_career_competitive pay_competitive",
+          "count": 15
+        },
+        {
+          "id": 3,
+          "title": "People & coworkers",
+          "keywords": [
+            "gute",
+            "people great",
+            "people",
+            "nice"
+          ],
+          "originalName": "3_gute_people great_people_nice",
+          "count": 13
+        },
+        {
+          "id": 7,
+          "title": "Work perks & discounts",
+          "keywords": [
+            "12",
+            "work perks",
+            "discount venngo",
+            "decent time"
+          ],
+          "originalName": "7_12_work perks_discount venngo_decent time",
+          "count": 12
+        },
+        {
+          "id": 5,
+          "title": "Learning on the job",
+          "keywords": [
+            "lot",
+            "lot learn",
+            "work lot",
+            "learn good"
+          ],
+          "originalName": "5_lot_lot learn_work lot_learn good",
+          "count": 11
+        },
+        {
+          "id": 8,
+          "title": "Simple tasks",
+          "keywords": [
+            "easy",
+            "simple",
+            "handle",
+            "weight handle"
+          ],
+          "originalName": "8_easy_simple_handle_weight handle",
+          "count": 11
+        },
+        {
+          "id": 10,
+          "title": "Earnings",
+          "keywords": [
+            "guess good",
+            "good money",
+            "pretty",
+            "pay want"
+          ],
+          "originalName": "10_guess good_good money_pretty_pay want",
+          "count": 11
+        },
+        {
+          "id": 9,
+          "title": "Warehouse roles",
+          "keywords": [
+            "associates",
+            "assistant",
+            "warehouse associate",
+            "hands"
+          ],
+          "originalName": "9_associates_assistant_warehouse associate_hands",
+          "count": 10
+        },
+        {
+          "id": 6,
+          "title": "Warehouse & onboarding",
+          "keywords": [
+            "warehouse",
+            "amazon",
+            "onboarding",
+            "working mistake"
+          ],
+          "originalName": "6_warehouse_amazon_onboarding_working mistake",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "id": "review_cons",
+      "title": "Cons",
+      "available": 127,
+      "missing": 0,
+      "sentiment": {
+        "positive": 5,
+        "neutral": 35,
+        "negative": 87
+      },
+      "topics": [
+        {
+          "id": 0,
+          "title": "Heavy lifting",
+          "keywords": [
+            "heavy",
+            "lifting",
+            "heavy lifting",
+            "lot work"
+          ],
+          "originalName": "0_heavy_lifting_heavy lifting_lot work",
+          "count": 18
+        },
+        {
+          "id": 1,
+          "title": "Hiring & career growth",
+          "keywords": [
+            "opportunities",
+            "hiring",
+            "poor",
+            "growth"
+          ],
+          "originalName": "1_opportunities_hiring_poor_growth",
+          "count": 14
+        },
+        {
+          "id": 2,
+          "title": "Breaks & shift time",
+          "keywords": [
+            "break",
+            "time",
+            "break time",
+            "shift"
+          ],
+          "originalName": "2_break_time_break time_shift",
+          "count": 14
+        },
+        {
+          "id": 6,
+          "title": "Peak-season workload",
+          "keywords": [
+            "season",
+            "workload",
+            "peak",
+            "long shifts"
+          ],
+          "originalName": "6_season_workload_peak_long shifts",
+          "count": 13
+        },
+        {
+          "id": 3,
+          "title": "Skills & opportunities",
+          "keywords": [
+            "level",
+            "skills",
+            "ground",
+            "giving"
+          ],
+          "originalName": "3_level_skills_ground_giving",
+          "count": 11
+        },
+        {
+          "id": 4,
+          "title": "Noise & write-ups",
+          "keywords": [
+            "noise",
+            "little",
+            "write ups",
+            "patterns"
+          ],
+          "originalName": "4_noise_little_write ups_patterns",
+          "count": 10
+        },
+        {
+          "id": 10,
+          "title": "Moving around the warehouse",
+          "keywords": [
+            "warehouse",
+            "moved",
+            "lot",
+            "building"
+          ],
+          "originalName": "10_warehouse_moved_lot_building",
+          "count": 8
+        },
+        {
+          "id": 8,
+          "title": "Spanish-language work & weekend comments",
+          "keywords": [
+            "trabajo",
+            "fines semana",
+            "fines",
+            "se"
+          ],
+          "originalName": "8_trabajo_fines semana_fines_se",
+          "count": 8
+        },
+        {
+          "id": 5,
+          "title": "Mixed workplace concerns",
+          "keywords": [
+            "cons",
+            "allow",
+            "human",
+            "copy response"
+          ],
+          "originalName": "5_cons_allow_human_copy response",
+          "count": 8
+        },
+        {
+          "id": 7,
+          "title": "Internal politics",
+          "keywords": [
+            "politics",
+            "internal",
+            "internal politics",
+            "advance"
+          ],
+          "originalName": "7_politics_internal_internal politics_advance",
+          "count": 7
+        },
+        {
+          "id": 9,
+          "title": "Leadership & favoritism",
+          "keywords": [
+            "leadership",
+            "unhealthy",
+            "favoritism",
+            "culture"
+          ],
+          "originalName": "9_leadership_unhealthy_favoritism_culture",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "title": "Summary",
+      "available": 126,
+      "missing": 1,
+      "sentiment": {
+        "positive": 49,
+        "neutral": 50,
+        "negative": 27
+      },
+      "topics": [
+        {
+          "id": 0,
+          "title": "Pay",
+          "keywords": [
+            "pay",
+            "pay good",
+            "decent pay",
+            "rate"
+          ],
+          "originalName": "0_pay_pay good_decent pay_rate",
+          "count": 20
+        },
+        {
+          "id": 2,
+          "title": "Warehouse roles",
+          "keywords": [
+            "warehouse",
+            "associate",
+            "warehouse associate",
+            "amazon warehouse"
+          ],
+          "originalName": "2_warehouse_associate_warehouse associate_amazon warehouse",
+          "count": 18
+        },
+        {
+          "id": 5,
+          "title": "Workplace impressions",
+          "keywords": [
+            "place work",
+            "place",
+            "place starters",
+            "loved"
+          ],
+          "originalName": "5_place work_place_place starters_loved",
+          "count": 16
+        },
+        {
+          "id": 1,
+          "title": "Brief neutral comments",
+          "keywords": [
+            "meh",
+            "rating mco1",
+            "ok amzn",
+            "ok"
+          ],
+          "originalName": "1_meh_rating mco1_ok amzn_ok",
+          "count": 13
+        },
+        {
+          "id": 11,
+          "title": "A place to learn",
+          "keywords": [
+            "place good",
+            "good place",
+            "learn good",
+            "learn"
+          ],
+          "originalName": "11_place good_good place_learn good_learn",
+          "count": 12
+        },
+        {
+          "id": 6,
+          "title": "Satisfaction",
+          "keywords": [
+            "satisfied",
+            "okay decent",
+            "good satisfied",
+            "good okay"
+          ],
+          "originalName": "6_satisfied_okay decent_good satisfied_good okay",
+          "count": 11
+        },
+        {
+          "id": 4,
+          "title": "Demanding work",
+          "keywords": [
+            "job hard",
+            "hard",
+            "hard work",
+            "demanding"
+          ],
+          "originalName": "4_job hard_hard_hard work_demanding",
+          "count": 11
+        },
+        {
+          "id": 10,
+          "title": "Benefits",
+          "keywords": [
+            "benefits",
+            "great benefits",
+            "good benefits",
+            "awesome"
+          ],
+          "originalName": "10_benefits_great benefits_good benefits_awesome",
+          "count": 11
+        },
+        {
+          "id": 7,
+          "title": "General Amazon comments",
+          "keywords": [
+            "amazon amazon",
+            "pretty good",
+            "pretty",
+            "good working"
+          ],
+          "originalName": "7_amazon amazon_pretty good_pretty_good working",
+          "count": 9
+        },
+        {
+          "id": 3,
+          "title": "Positive experiences",
+          "keywords": [
+            "amazing",
+            "good experience",
+            "experience",
+            "amazing amazing"
+          ],
+          "originalName": "3_amazing_good experience_experience_amazing amazing",
+          "count": 9
+        },
+        {
+          "id": 9,
+          "title": "Mixed evaluations",
+          "keywords": [
+            "bad",
+            "good great",
+            "ideal",
+            "worth"
+          ],
+          "originalName": "9_bad_good great_ideal_worth",
+          "count": 9
+        },
+        {
+          "id": 8,
+          "title": "Negative experiences",
+          "keywords": [
+            "worst",
+            "terrible",
+            "american",
+            "shop"
+          ],
+          "originalName": "8_worst_terrible_american_shop",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "id": "advice_to_management",
+      "title": "Advice to management",
+      "available": 37,
+      "missing": 90,
+      "sentiment": {
+        "positive": 12,
+        "neutral": 12,
+        "negative": 13
+      },
+      "topics": [
+        {
+          "id": 2,
+          "title": "Hiring & mixed suggestions",
+          "keywords": [
+            "know",
+            "hiring",
+            "don",
+            "way"
+          ],
+          "originalName": "2_know_hiring_don_way",
+          "count": 11
+        },
+        {
+          "id": 0,
+          "title": "Managers, HR & associates",
+          "keywords": [
+            "associates",
+            "zu",
+            "managers",
+            "hr"
+          ],
+          "originalName": "0_associates_zu_managers_hr",
+          "count": 9
+        },
+        {
+          "id": 1,
+          "title": "Employee programs & balance",
+          "keywords": [
+            "employee",
+            "programs",
+            "day",
+            "balance"
+          ],
+          "originalName": "1_employee_programs_day_balance",
+          "count": 8
+        }
+      ]
+    }
+  ],
+  "distributions": [
+    {
+      "field": "review_pros",
+      "method": "zero_shot",
+      "theme": "physical_demand",
+      "count": 0,
+      "percent": 0.0
+    },
+    {
+      "field": "review_pros",
+      "method": "zero_shot",
+      "theme": "management",
+      "count": 2,
+      "percent": 1.6
+    },
+    {
+      "field": "review_pros",
+      "method": "zero_shot",
+      "theme": "workplace_politics",
+      "count": 0,
+      "percent": 0.0
+    },
+    {
+      "field": "review_pros",
+      "method": "zero_shot",
+      "theme": "bathroom_access",
+      "count": 3,
+      "percent": 2.4
+    },
+    {
+      "field": "review_pros",
+      "method": "zero_shot",
+      "theme": "work_pace",
+      "count": 44,
+      "percent": 34.6
+    },
+    {
+      "field": "review_pros",
+      "method": "zero_shot",
+      "theme": "career_growth",
+      "count": 40,
+      "percent": 31.5
+    },
+    {
+      "field": "review_pros",
+      "method": "zero_shot",
+      "theme": "pay_benefits",
+      "count": 58,
+      "percent": 45.7
+    },
+    {
+      "field": "review_pros",
+      "method": "zero_shot",
+      "theme": "schedule_flexibility",
+      "count": 23,
+      "percent": 18.1
+    },
+    {
+      "field": "review_pros",
+      "method": "zero_shot",
+      "theme": "culture_people",
+      "count": 30,
+      "percent": 23.6
+    },
+    {
+      "field": "review_pros",
+      "method": "bertopic_mapped",
+      "theme": "physical_demand",
+      "count": 11,
+      "percent": 8.7
+    },
+    {
+      "field": "review_pros",
+      "method": "bertopic_mapped",
+      "theme": "management",
+      "count": 0,
+      "percent": 0.0
+    },
+    {
+      "field": "review_pros",
+      "method": "bertopic_mapped",
+      "theme": "workplace_politics",
+      "count": 0,
+      "percent": 0.0
+    },
+    {
+      "field": "review_pros",
+      "method": "bertopic_mapped",
+      "theme": "bathroom_access",
+      "count": 0,
+      "percent": 0.0
+    },
+    {
+      "field": "review_pros",
+      "method": "bertopic_mapped",
+      "theme": "work_pace",
+      "count": 57,
+      "percent": 44.9
+    },
+    {
+      "field": "review_pros",
+      "method": "bertopic_mapped",
+      "theme": "career_growth",
+      "count": 26,
+      "percent": 20.5
+    },
+    {
+      "field": "review_pros",
+      "method": "bertopic_mapped",
+      "theme": "pay_benefits",
+      "count": 59,
+      "percent": 46.5
+    },
+    {
+      "field": "review_pros",
+      "method": "bertopic_mapped",
+      "theme": "schedule_flexibility",
+      "count": 63,
+      "percent": 49.6
+    },
+    {
+      "field": "review_pros",
+      "method": "bertopic_mapped",
+      "theme": "culture_people",
+      "count": 21,
+      "percent": 16.5
+    },
+    {
+      "field": "review_cons",
+      "method": "zero_shot",
+      "theme": "physical_demand",
+      "count": 2,
+      "percent": 1.6
+    },
+    {
+      "field": "review_cons",
+      "method": "zero_shot",
+      "theme": "management",
+      "count": 27,
+      "percent": 21.3
+    },
+    {
+      "field": "review_cons",
+      "method": "zero_shot",
+      "theme": "workplace_politics",
+      "count": 1,
+      "percent": 0.8
+    },
+    {
+      "field": "review_cons",
+      "method": "zero_shot",
+      "theme": "bathroom_access",
+      "count": 24,
+      "percent": 18.9
+    },
+    {
+      "field": "review_cons",
+      "method": "zero_shot",
+      "theme": "work_pace",
+      "count": 17,
+      "percent": 13.4
+    },
+    {
+      "field": "review_cons",
+      "method": "zero_shot",
+      "theme": "career_growth",
+      "count": 26,
+      "percent": 20.5
+    },
+    {
+      "field": "review_cons",
+      "method": "zero_shot",
+      "theme": "pay_benefits",
+      "count": 18,
+      "percent": 14.2
+    },
+    {
+      "field": "review_cons",
+      "method": "zero_shot",
+      "theme": "schedule_flexibility",
+      "count": 19,
+      "percent": 15.0
+    },
+    {
+      "field": "review_cons",
+      "method": "zero_shot",
+      "theme": "culture_people",
+      "count": 25,
+      "percent": 19.7
+    },
+    {
+      "field": "review_cons",
+      "method": "bertopic_mapped",
+      "theme": "physical_demand",
+      "count": 36,
+      "percent": 28.3
+    },
+    {
+      "field": "review_cons",
+      "method": "bertopic_mapped",
+      "theme": "management",
+      "count": 19,
+      "percent": 15.0
+    },
+    {
+      "field": "review_cons",
+      "method": "bertopic_mapped",
+      "theme": "workplace_politics",
+      "count": 34,
+      "percent": 26.8
+    },
+    {
+      "field": "review_cons",
+      "method": "bertopic_mapped",
+      "theme": "bathroom_access",
+      "count": 0,
+      "percent": 0.0
+    },
+    {
+      "field": "review_cons",
+      "method": "bertopic_mapped",
+      "theme": "work_pace",
+      "count": 57,
+      "percent": 44.9
+    },
+    {
+      "field": "review_cons",
+      "method": "bertopic_mapped",
+      "theme": "career_growth",
+      "count": 24,
+      "percent": 18.9
+    },
+    {
+      "field": "review_cons",
+      "method": "bertopic_mapped",
+      "theme": "pay_benefits",
+      "count": 14,
+      "percent": 11.0
+    },
+    {
+      "field": "review_cons",
+      "method": "bertopic_mapped",
+      "theme": "schedule_flexibility",
+      "count": 49,
+      "percent": 38.6
+    },
+    {
+      "field": "review_cons",
+      "method": "bertopic_mapped",
+      "theme": "culture_people",
+      "count": 28,
+      "percent": 22.0
+    },
+    {
+      "field": "summary",
+      "method": "zero_shot",
+      "theme": "physical_demand",
+      "count": 0,
+      "percent": 0.0
+    },
+    {
+      "field": "summary",
+      "method": "zero_shot",
+      "theme": "management",
+      "count": 9,
+      "percent": 7.1
+    },
+    {
+      "field": "summary",
+      "method": "zero_shot",
+      "theme": "workplace_politics",
+      "count": 0,
+      "percent": 0.0
+    },
+    {
+      "field": "summary",
+      "method": "zero_shot",
+      "theme": "bathroom_access",
+      "count": 33,
+      "percent": 26.2
+    },
+    {
+      "field": "summary",
+      "method": "zero_shot",
+      "theme": "work_pace",
+      "count": 6,
+      "percent": 4.8
+    },
+    {
+      "field": "summary",
+      "method": "zero_shot",
+      "theme": "career_growth",
+      "count": 20,
+      "percent": 15.9
+    },
+    {
+      "field": "summary",
+      "method": "zero_shot",
+      "theme": "pay_benefits",
+      "count": 16,
+      "percent": 12.7
+    },
+    {
+      "field": "summary",
+      "method": "zero_shot",
+      "theme": "schedule_flexibility",
+      "count": 6,
+      "percent": 4.8
+    },
+    {
+      "field": "summary",
+      "method": "zero_shot",
+      "theme": "culture_people",
+      "count": 15,
+      "percent": 11.9
+    },
+    {
+      "field": "summary",
+      "method": "bertopic_mapped",
+      "theme": "physical_demand",
+      "count": 11,
+      "percent": 8.7
+    },
+    {
+      "field": "summary",
+      "method": "bertopic_mapped",
+      "theme": "management",
+      "count": 0,
+      "percent": 0.0
+    },
+    {
+      "field": "summary",
+      "method": "bertopic_mapped",
+      "theme": "workplace_politics",
+      "count": 0,
+      "percent": 0.0
+    },
+    {
+      "field": "summary",
+      "method": "bertopic_mapped",
+      "theme": "bathroom_access",
+      "count": 0,
+      "percent": 0.0
+    },
+    {
+      "field": "summary",
+      "method": "bertopic_mapped",
+      "theme": "work_pace",
+      "count": 43,
+      "percent": 34.1
+    },
+    {
+      "field": "summary",
+      "method": "bertopic_mapped",
+      "theme": "career_growth",
+      "count": 0,
+      "percent": 0.0
+    },
+    {
+      "field": "summary",
+      "method": "bertopic_mapped",
+      "theme": "pay_benefits",
+      "count": 38,
+      "percent": 30.2
+    },
+    {
+      "field": "summary",
+      "method": "bertopic_mapped",
+      "theme": "schedule_flexibility",
+      "count": 11,
+      "percent": 8.7
+    },
+    {
+      "field": "summary",
+      "method": "bertopic_mapped",
+      "theme": "culture_people",
+      "count": 16,
+      "percent": 12.7
+    },
+    {
+      "field": "advice_to_management",
+      "method": "zero_shot",
+      "theme": "physical_demand",
+      "count": 1,
+      "percent": 2.7
+    },
+    {
+      "field": "advice_to_management",
+      "method": "zero_shot",
+      "theme": "management",
+      "count": 4,
+      "percent": 10.8
+    },
+    {
+      "field": "advice_to_management",
+      "method": "zero_shot",
+      "theme": "workplace_politics",
+      "count": 1,
+      "percent": 2.7
+    },
+    {
+      "field": "advice_to_management",
+      "method": "zero_shot",
+      "theme": "bathroom_access",
+      "count": 8,
+      "percent": 21.6
+    },
+    {
+      "field": "advice_to_management",
+      "method": "zero_shot",
+      "theme": "work_pace",
+      "count": 5,
+      "percent": 13.5
+    },
+    {
+      "field": "advice_to_management",
+      "method": "zero_shot",
+      "theme": "career_growth",
+      "count": 13,
+      "percent": 35.1
+    },
+    {
+      "field": "advice_to_management",
+      "method": "zero_shot",
+      "theme": "pay_benefits",
+      "count": 8,
+      "percent": 21.6
+    },
+    {
+      "field": "advice_to_management",
+      "method": "zero_shot",
+      "theme": "schedule_flexibility",
+      "count": 2,
+      "percent": 5.4
+    },
+    {
+      "field": "advice_to_management",
+      "method": "zero_shot",
+      "theme": "culture_people",
+      "count": 12,
+      "percent": 32.4
+    },
+    {
+      "field": "advice_to_management",
+      "method": "bertopic_mapped",
+      "theme": "physical_demand",
+      "count": 0,
+      "percent": 0.0
+    },
+    {
+      "field": "advice_to_management",
+      "method": "bertopic_mapped",
+      "theme": "management",
+      "count": 17,
+      "percent": 45.9
+    },
+    {
+      "field": "advice_to_management",
+      "method": "bertopic_mapped",
+      "theme": "workplace_politics",
+      "count": 8,
+      "percent": 21.6
+    },
+    {
+      "field": "advice_to_management",
+      "method": "bertopic_mapped",
+      "theme": "bathroom_access",
+      "count": 0,
+      "percent": 0.0
+    },
+    {
+      "field": "advice_to_management",
+      "method": "bertopic_mapped",
+      "theme": "work_pace",
+      "count": 8,
+      "percent": 21.6
+    },
+    {
+      "field": "advice_to_management",
+      "method": "bertopic_mapped",
+      "theme": "career_growth",
+      "count": 24,
+      "percent": 64.9
+    },
+    {
+      "field": "advice_to_management",
+      "method": "bertopic_mapped",
+      "theme": "pay_benefits",
+      "count": 19,
+      "percent": 51.4
+    },
+    {
+      "field": "advice_to_management",
+      "method": "bertopic_mapped",
+      "theme": "schedule_flexibility",
+      "count": 8,
+      "percent": 21.6
+    },
+    {
+      "field": "advice_to_management",
+      "method": "bertopic_mapped",
+      "theme": "culture_people",
+      "count": 17,
+      "percent": 45.9
+    },
+    {
+      "field": "review_pros",
+      "method": "keyword",
+      "theme": "physical_demand",
+      "count": 1,
+      "percent": 0.8
+    },
+    {
+      "field": "review_pros",
+      "method": "keyword",
+      "theme": "management",
+      "count": 5,
+      "percent": 3.9
+    },
+    {
+      "field": "review_pros",
+      "method": "keyword",
+      "theme": "workplace_politics",
+      "count": 0,
+      "percent": 0.0
+    },
+    {
+      "field": "review_pros",
+      "method": "keyword",
+      "theme": "bathroom_access",
+      "count": 0,
+      "percent": 0.0
+    },
+    {
+      "field": "review_pros",
+      "method": "keyword",
+      "theme": "work_pace",
+      "count": 2,
+      "percent": 1.6
+    },
+    {
+      "field": "review_pros",
+      "method": "keyword",
+      "theme": "career_growth",
+      "count": 13,
+      "percent": 10.2
+    },
+    {
+      "field": "review_pros",
+      "method": "keyword",
+      "theme": "pay_benefits",
+      "count": 66,
+      "percent": 52.0
+    },
+    {
+      "field": "review_pros",
+      "method": "keyword",
+      "theme": "schedule_flexibility",
+      "count": 33,
+      "percent": 26.0
+    },
+    {
+      "field": "review_pros",
+      "method": "keyword",
+      "theme": "culture_people",
+      "count": 16,
+      "percent": 12.6
+    },
+    {
+      "field": "review_cons",
+      "method": "keyword",
+      "theme": "physical_demand",
+      "count": 26,
+      "percent": 20.5
+    },
+    {
+      "field": "review_cons",
+      "method": "keyword",
+      "theme": "management",
+      "count": 23,
+      "percent": 18.1
+    },
+    {
+      "field": "review_cons",
+      "method": "keyword",
+      "theme": "workplace_politics",
+      "count": 14,
+      "percent": 11.0
+    },
+    {
+      "field": "review_cons",
+      "method": "keyword",
+      "theme": "bathroom_access",
+      "count": 3,
+      "percent": 2.4
+    },
+    {
+      "field": "review_cons",
+      "method": "keyword",
+      "theme": "work_pace",
+      "count": 14,
+      "percent": 11.0
+    },
+    {
+      "field": "review_cons",
+      "method": "keyword",
+      "theme": "career_growth",
+      "count": 11,
+      "percent": 8.7
+    },
+    {
+      "field": "review_cons",
+      "method": "keyword",
+      "theme": "pay_benefits",
+      "count": 12,
+      "percent": 9.4
+    },
+    {
+      "field": "review_cons",
+      "method": "keyword",
+      "theme": "schedule_flexibility",
+      "count": 33,
+      "percent": 26.0
+    },
+    {
+      "field": "review_cons",
+      "method": "keyword",
+      "theme": "culture_people",
+      "count": 21,
+      "percent": 16.5
+    },
+    {
+      "field": "summary",
+      "method": "keyword",
+      "theme": "physical_demand",
+      "count": 2,
+      "percent": 1.6
+    },
+    {
+      "field": "summary",
+      "method": "keyword",
+      "theme": "management",
+      "count": 2,
+      "percent": 1.6
+    },
+    {
+      "field": "summary",
+      "method": "keyword",
+      "theme": "workplace_politics",
+      "count": 2,
+      "percent": 1.6
+    },
+    {
+      "field": "summary",
+      "method": "keyword",
+      "theme": "bathroom_access",
+      "count": 0,
+      "percent": 0.0
+    },
+    {
+      "field": "summary",
+      "method": "keyword",
+      "theme": "work_pace",
+      "count": 4,
+      "percent": 3.2
+    },
+    {
+      "field": "summary",
+      "method": "keyword",
+      "theme": "career_growth",
+      "count": 4,
+      "percent": 3.2
+    },
+    {
+      "field": "summary",
+      "method": "keyword",
+      "theme": "pay_benefits",
+      "count": 18,
+      "percent": 14.3
+    },
+    {
+      "field": "summary",
+      "method": "keyword",
+      "theme": "schedule_flexibility",
+      "count": 2,
+      "percent": 1.6
+    },
+    {
+      "field": "summary",
+      "method": "keyword",
+      "theme": "culture_people",
+      "count": 2,
+      "percent": 1.6
+    },
+    {
+      "field": "advice_to_management",
+      "method": "keyword",
+      "theme": "physical_demand",
+      "count": 3,
+      "percent": 8.1
+    },
+    {
+      "field": "advice_to_management",
+      "method": "keyword",
+      "theme": "management",
+      "count": 12,
+      "percent": 32.4
+    },
+    {
+      "field": "advice_to_management",
+      "method": "keyword",
+      "theme": "workplace_politics",
+      "count": 5,
+      "percent": 13.5
+    },
+    {
+      "field": "advice_to_management",
+      "method": "keyword",
+      "theme": "bathroom_access",
+      "count": 0,
+      "percent": 0.0
+    },
+    {
+      "field": "advice_to_management",
+      "method": "keyword",
+      "theme": "work_pace",
+      "count": 1,
+      "percent": 2.7
+    },
+    {
+      "field": "advice_to_management",
+      "method": "keyword",
+      "theme": "career_growth",
+      "count": 5,
+      "percent": 13.5
+    },
+    {
+      "field": "advice_to_management",
+      "method": "keyword",
+      "theme": "pay_benefits",
+      "count": 2,
+      "percent": 5.4
+    },
+    {
+      "field": "advice_to_management",
+      "method": "keyword",
+      "theme": "schedule_flexibility",
+      "count": 5,
+      "percent": 13.5
+    },
+    {
+      "field": "advice_to_management",
+      "method": "keyword",
+      "theme": "culture_people",
+      "count": 9,
+      "percent": 24.3
+    }
+  ],
+  "ratings": [
+    {
+      "id": "rating_overall",
+      "title": "Overall experience",
+      "available": 125,
+      "missing": 2,
+      "mean": 3.5,
+      "counts": [
+        11,
+        10,
+        38,
+        37,
+        29
+      ]
+    },
+    {
+      "id": "rating_compensation_benefits",
+      "title": "Pay & benefits",
+      "available": 87,
+      "missing": 40,
+      "mean": 3.72,
+      "counts": [
+        7,
+        6,
+        21,
+        23,
+        30
+      ]
+    },
+    {
+      "id": "rating_work_life",
+      "title": "Work-life balance",
+      "available": 88,
+      "missing": 39,
+      "mean": 3.07,
+      "counts": [
+        21,
+        10,
+        19,
+        18,
+        20
+      ]
+    },
+    {
+      "id": "rating_senior_leadership",
+      "title": "Senior leadership",
+      "available": 84,
+      "missing": 43,
+      "mean": 3.12,
+      "counts": [
+        18,
+        9,
+        23,
+        13,
+        21
+      ]
+    },
+    {
+      "id": "rating_career_opportunities",
+      "title": "Career opportunities",
+      "available": 88,
+      "missing": 39,
+      "mean": 3.28,
+      "counts": [
+        14,
+        10,
+        24,
+        17,
+        23
+      ]
+    },
+    {
+      "id": "rating_culture_values",
+      "title": "Culture & values",
+      "available": 86,
+      "missing": 41,
+      "mean": 3.23,
+      "counts": [
+        18,
+        11,
+        15,
+        17,
+        25
+      ]
+    },
+    {
+      "id": "rating_diversity_inclusion",
+      "title": "Diversity & inclusion",
+      "available": 84,
+      "missing": 43,
+      "mean": 3.68,
+      "counts": [
+        11,
+        7,
+        13,
+        20,
+        33
+      ]
+    }
+  ],
+  "focusedIssues": {
+    "bathroom_access": {
+      "fieldCount": 3,
+      "reviewCount": 3
+    },
+    "workplace_politics": {
+      "fieldCount": 21,
+      "reviewCount": 17
+    }
+  }
+}
