@@ -194,6 +194,7 @@ def compare_theme_models(df, *, columns=TEXT_COLUMNS, themes=None,
     and the fitted topic_model. Tables are returned in memory; the runner script
     handles saving them. Full scores remain available for inspecting thresholds.
     """
+    call_start = perf_counter()
     # Step 1: check configuration before loading expensive model dependencies.
     for name, value in [('zero_threshold', zero_threshold),
                         ('topic_threshold', topic_threshold),
@@ -201,6 +202,8 @@ def compare_theme_models(df, *, columns=TEXT_COLUMNS, themes=None,
         _threshold(value, name)
     if batch_size < 1 or min_topic_size < 2:
         raise ValueError('batch_size must be positive and min_topic_size at least two')
+    print('Loading comparison dependencies (a cold import can take time)...', flush=True)
+    import_start = perf_counter()
     import numpy as np
     import pandas as pd
     from transformers import set_seed
@@ -210,6 +213,8 @@ def compare_theme_models(df, *, columns=TEXT_COLUMNS, themes=None,
     from hdbscan import HDBSCAN
     from umap import UMAP
     from sklearn.feature_extraction.text import CountVectorizer
+    import_seconds = perf_counter() - import_start
+    print(f'Dependencies ready in {import_seconds:.1f}s.', flush=True)
 
     themes = THEME_DESCRIPTIONS if themes is None else themes
     if not themes or not all(isinstance(v, str) and v.strip() for v in themes.values()):
@@ -239,10 +244,11 @@ def compare_theme_models(df, *, columns=TEXT_COLUMNS, themes=None,
 
     # Step 3: generate semantic vectors without updating the encoder's weights.
     # Separate model-loading time from embedding, clustering, and scoring time.
-    print('BERTopic: discovering topics with multilingual sentence embeddings...')
+    print('BERTopic: loading the sentence embedding model...', flush=True)
     start = perf_counter()
     encoder = SentenceTransformer(embedding_model, device=embedding_device)
     embedding_load_seconds = perf_counter() - start
+    print(f'BERTopic: encoder ready in {embedding_load_seconds:.1f}s; encoding fields...', flush=True)
     start = perf_counter()
     chunks, chunk_owners = [], []
     # Reserve two token positions for the encoder's usual boundary tokens.
@@ -283,11 +289,13 @@ def compare_theme_models(df, *, columns=TEXT_COLUMNS, themes=None,
         # reduces the influence of frequent words in the keyword representations.
         ctfidf_model=ClassTfidfTransformer(reduce_frequent_words=True),
         calculate_probabilities=False, verbose=False)
+    print('BERTopic: fitting UMAP and HDBSCAN (the first run may compile Numba code)...', flush=True)
     primary_topics, _ = model.fit_transform(texts, embeddings)
     topic_info = model.get_topic_info()
     # -1 is the noise bucket, not a discovered topic to map to workplace themes.
     topic_ids = sorted(int(t) for t in topic_info.Topic if t != -1)
     topic_scores = [dict() for _ in texts]
+    print(f'BERTopic: found {len(topic_ids)} topics; calculating field assignments...', flush=True)
     if topic_ids:
         # Step 5: estimate multiple topic weights per text using BERTopic's lexical
         # approximation. These are separate from HDBSCAN cluster memberships.
@@ -305,6 +313,7 @@ def compare_theme_models(df, *, columns=TEXT_COLUMNS, themes=None,
 
     # Step 6: align discovered topic keywords to the predefined theme vocabulary.
     # This post-processing never changes the clusters and is not a gold-label source.
+    print('BERTopic: aligning discovered topics to the configured themes...', flush=True)
     topic_texts = [' '.join(word for word, _ in model.get_topic(t)) for t in topic_ids]
     suggested_mapping, alignment_rows = {}, []
     if topic_ids:
@@ -397,6 +406,8 @@ def compare_theme_models(df, *, columns=TEXT_COLUMNS, themes=None,
         'zero_load_seconds': zero_load_seconds, 'zero_inference_seconds': zero_inference_seconds,
         'embedding_load_seconds': embedding_load_seconds, 'bertopic_fit_and_score_seconds': bertopic_seconds,
         'total_seconds': perf_counter() - total_start,
+        'dependency_import_seconds': import_seconds,
+        'wall_seconds': perf_counter() - call_start,
         'input_sha256': sha256(documents[['document_id', 'text']].to_json().encode()).hexdigest(),
         'packages': {name: version(name) for name in ['transformers', 'sentence-transformers',
                                                      'bertopic', 'torch', 'scikit-learn']},
@@ -467,6 +478,34 @@ def compare_theme_models_by_column(df, *, columns=TEXT_COLUMNS, themes=None, **k
         'column_comparison': comparison,
         'metadata': metadata,
     }
+
+
+def rethreshold_comparison(result, *, zero_threshold=0.5, topic_threshold=0.1,
+                           mapping_threshold=0.35, topic_mapping=None, gold=None):
+    """Rebuild labels/summary tables from full saved scores without model runs."""
+    for name, value in [('zero_threshold', zero_threshold),
+                        ('topic_threshold', topic_threshold),
+                        ('mapping_threshold', mapping_threshold)]:
+        _threshold(value, name)
+    base = dict(result)
+    predictions = result['predictions'].copy()
+    predictions['zero_shot_labels'] = [select_labels(scores, zero_threshold)
+                                      for scores in predictions.zero_shot_scores]
+    predictions['bertopic_labels'] = [select_labels(scores, topic_threshold)
+                                     for scores in predictions.bertopic_scores]
+    base['predictions'] = predictions
+    if topic_mapping is None:
+        topic_mapping = {
+            int(row.topic_id): select_labels(row.cosine_scores, mapping_threshold)
+            for row in result['topic_alignment'].itertuples(index=False)
+        }
+        mapping_status = 'provisional_embedding_mapping'
+    else:
+        mapping_status = 'user_supplied_mapping'
+    updated = apply_topic_mapping(base, topic_mapping, gold=gold)
+    updated['metadata'].update(zero_threshold=zero_threshold, topic_threshold=topic_threshold,
+                               mapping_threshold=mapping_threshold, mapping_status=mapping_status)
+    return updated
 
 
 def apply_topic_mapping(result, mapping, gold=None):

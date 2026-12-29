@@ -1,0 +1,44 @@
+{
+  "scope": "review-level, field attribution not yet confirmed",
+  "prediction_source": "saved pooled BERTopic and zero-shot",
+  "reviews": {
+    "27": {
+      "sentiment": "positive",
+      "themes": [
+        "work_pace"
+      ],
+      "notes": null
+    },
+    "112": {
+      "sentiment": "positive",
+      "themes": [
+        "work_pace",
+        "management"
+      ],
+      "notes": null
+    },
+    "82": {
+      "sentiment": "positive",
+      "themes": [
+        "work_pace",
+        "workplace_politics"
+      ],
+      "notes": null
+    },
+    "56": {
+      "sentiment": "positive",
+      "themes": [
+        "workplace_politics",
+        "management"
+      ],
+      "notes": null
+    },
+    "45": {
+      "sentiment": "positive",
+      "themes": [
+        "culture_people"
+      ],
+      "notes": null
+    }
+  }
+}

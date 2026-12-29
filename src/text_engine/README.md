@@ -188,6 +188,38 @@ environment is available at `.venv-theme/bin/python`; alternatively run:
 .venv-theme/bin/python scripts/run_theme_comparison.py
 ```
 
+The notebook comparison and this command now **load matching saved tables by
+default**, without importing Transformers, loading model weights, or refitting
+BERTopic. The loader verifies the prepared input hash, all review identities and
+texts, theme descriptions, model names, seed, and discovery settings. New exports
+also include table integrity hashes. A different input or missing cache raises a
+clear error rather than silently starting expensive work.
+
+For an intentional fresh run, set `RECOMPUTE_POOLED_MODELS = True` in the notebook,
+or use:
+
+```sh
+.venv-theme/bin/python scripts/run_theme_comparison.py --recompute
+```
+
+Fresh runs save their tables automatically. Changing only zero-shot, topic, or
+mapping thresholds can reuse the full saved scores; the comparison summaries
+and current human-reference metrics are recalculated without inference. Original
+model versions and timings remain recorded as the saved run's provenance. The
+additional `cache_load_seconds` reports the actual table-loading time. Cached
+results contain `topic_model=None`; a live fitted object is needed only for new
+model inference, not for charts, topic remapping, or human evaluation.
+
+Dependency installation is a separate, opt-in setup step. Do not reinstall or
+upgrade packages during every notebook run. Fresh model runs print progress for
+imports, NLI batches, embedding, clustering, and mapping. `wall_seconds` includes
+dependency import time; older `total_seconds` measurements did not include it.
+
+The later independent-column experiment still fits four separate topic models.
+Skip it while manually labeling: the **Human evaluation: 20 random reviews**
+section runs independently and reads existing predictions. A pooled result must
+not be substituted for an independent-column mapping.
+
 `model_comparison.py` compares two different approaches on the same nonblank
 review fields across all four columns:
 

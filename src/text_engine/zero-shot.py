@@ -60,13 +60,16 @@ def classify_zero_shot(texts, themes=None, *, model=ZERO_SHOT_MODEL,
 
     # Keep this import local: merely importing the package must not initialize
     # model dependencies. A first real call may download uncached model weights.
+    print('Zero-shot: importing Transformers...', flush=True)
     from transformers import pipeline, set_seed
 
     set_seed(seed)
-    print(f'Zero-shot: scoring {len(texts)} fields against {len(themes)} themes...')
+    print(f'Zero-shot: loading {model}...', flush=True)
     start = perf_counter()
     classifier = pipeline('zero-shot-classification', model=model, device=device)
     load_seconds = perf_counter() - start
+    print(f'Zero-shot: model ready in {load_seconds:.1f}s; preparing '
+          f'{len(texts)} fields against {len(themes)} themes...', flush=True)
     start = perf_counter()
     chunks, owners = [], []
     for i, text in enumerate(texts):
@@ -78,7 +81,11 @@ def classify_zero_shot(texts, themes=None, *, model=ZERO_SHOT_MODEL,
     # owners[k] tells us which original input produced flattened chunk k.
     scores = [{name: 0.0 for name in themes} for _ in texts]
     description_to_name = {description: name for name, description in themes.items()}
-    for offset in range(0, len(chunks), batch_size):
+    n_batches = (len(chunks) + batch_size - 1) // batch_size
+    print(f'Zero-shot: {len(chunks)} chunks, {len(chunks) * len(themes)} '
+          f'text/theme pairs in {n_batches} batches.', flush=True)
+    progress_every = max(1, n_batches // 10)
+    for batch_number, offset in enumerate(range(0, len(chunks), batch_size), 1):
         # With multi_label=True each theme is evaluated independently: two themes
         # can both score highly. This is theme relevance, not sentiment polarity.
         outputs = classifier(chunks[offset:offset + batch_size],
@@ -94,5 +101,7 @@ def classify_zero_shot(texts, themes=None, *, model=ZERO_SHOT_MODEL,
                 # not a distribution summing to one; long fields get more chances
                 # to exceed a downstream cutoff than short fields.
                 scores[owner][name] = max(scores[owner][name], float(score))
+        if batch_number % progress_every == 0 or batch_number == n_batches:
+            print(f'Zero-shot: batch {batch_number}/{n_batches} complete.', flush=True)
     return {'scores': scores, 'load_seconds': load_seconds,
             'inference_seconds': perf_counter() - start}

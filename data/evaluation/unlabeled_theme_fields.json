@@ -1,0 +1,6520 @@
+[
+  {
+    "review_id":1,
+    "column":"review_cons",
+    "text":"inhumane draining physically &amp; mentally",
+    "zero_shot_labels":[
+      "management",
+      "bathroom_access"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "management",
+      "bathroom_access"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":1,
+    "column":"review_pros",
+    "text":"not interactive can leave or take off whenever as long as you have time easy work",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      9,
+      18,
+      27
+    ],
+    "bertopic_theme_labels":[
+      "physical_demand",
+      "work_pace",
+      "career_growth",
+      "pay_benefits",
+      "schedule_flexibility"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "physical_demand",
+      "work_pace",
+      "career_growth",
+      "pay_benefits",
+      "schedule_flexibility"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":1,
+    "column":"summary",
+    "text":"Amazon",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      3,
+      13
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":2,
+    "column":"review_cons",
+    "text":"Sticks rules and completing targets any how, otherwise get warning",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      1
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":2,
+    "column":"summary",
+    "text":"Good",
+    "zero_shot_labels":[
+      "bathroom_access"
+    ],
+    "bertopic_labels":[
+      19
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "bathroom_access"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":2,
+    "column":"advice_to_management",
+    "text":"Remove all attitude manager from warehouse",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":3,
+    "column":"review_pros",
+    "text":"help to grow , good pay ,",
+    "zero_shot_labels":[
+      "career_growth",
+      "pay_benefits"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "career_growth",
+      "pay_benefits"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":3,
+    "column":"summary",
+    "text":"Good experience",
+    "zero_shot_labels":[
+      "bathroom_access"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "bathroom_access"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":4,
+    "column":"review_cons",
+    "text":"Tough on the body Labor intensive",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      6
+    ],
+    "bertopic_theme_labels":[
+      "physical_demand",
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "physical_demand",
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":4,
+    "column":"review_pros",
+    "text":"Plenty of work Meet new people",
+    "zero_shot_labels":[
+      "culture_people"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "culture_people"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":4,
+    "column":"summary",
+    "text":"Dhdh",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      2
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":6,
+    "column":"review_cons",
+    "text":"management does not care about its employees. hours are way to long.",
+    "zero_shot_labels":[
+      "management"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "management"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":6,
+    "column":"summary",
+    "text":"worst American sweat shop",
+    "zero_shot_labels":[
+      "bathroom_access"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "bathroom_access"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":7,
+    "column":"summary",
+    "text":"warehouse",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      13,
+      21
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":7,
+    "column":"advice_to_management",
+    "text":"should have physical strength",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      6
+    ],
+    "bertopic_theme_labels":[
+      "physical_demand",
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "physical_demand",
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":8,
+    "column":"review_cons",
+    "text":"people in charge wasnt very good",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":8,
+    "column":"review_pros",
+    "text":"decent work that wasnt too miserable",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      18
+    ],
+    "bertopic_theme_labels":[
+      "work_pace",
+      "career_growth",
+      "pay_benefits"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "work_pace",
+      "career_growth",
+      "pay_benefits"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":8,
+    "column":"summary",
+    "text":"less than ideal",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      28
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":8,
+    "column":"advice_to_management",
+    "text":"no",
+    "zero_shot_labels":[
+      "bathroom_access"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "bathroom_access"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":9,
+    "column":"review_cons",
+    "text":"Management absolutely is terrible at communicating",
+    "zero_shot_labels":[
+      "management",
+      "bathroom_access"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "management",
+      "bathroom_access"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":9,
+    "column":"summary",
+    "text":"Amazon",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      3,
+      13
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":10,
+    "column":"review_pros",
+    "text":"Workout and regularly routine habit",
+    "zero_shot_labels":[
+      "work_pace",
+      "career_growth",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "work_pace",
+      "career_growth",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":10,
+    "column":"summary",
+    "text":"Keep Going keep trying",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":11,
+    "column":"review_pros",
+    "text":"Tuition reimbursement Schedule flexibility Benefits Salary Overtime opportunities",
+    "zero_shot_labels":[
+      "pay_benefits"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "pay_benefits"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":11,
+    "column":"summary",
+    "text":"Amazon Fulfillment Center BDL2",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      3
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":12,
+    "column":"review_pros",
+    "text":"The benefits are great and start immediately",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      11
+    ],
+    "bertopic_theme_labels":[
+      "pay_benefits"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "pay_benefits"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":12,
+    "column":"summary",
+    "text":"pro\/cons",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":13,
+    "column":"review_cons",
+    "text":"night-shift overtime no cons at all",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      2,
+      23
+    ],
+    "bertopic_theme_labels":[
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":13,
+    "column":"summary",
+    "text":"warehouse associate",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      13,
+      21,
+      26
+    ],
+    "bertopic_theme_labels":[
+      "work_pace",
+      "career_growth",
+      "pay_benefits",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "work_pace",
+      "career_growth",
+      "pay_benefits",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":14,
+    "column":"review_cons",
+    "text":"Its a physical job so prepare to be tired.",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      6
+    ],
+    "bertopic_theme_labels":[
+      "physical_demand",
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "physical_demand",
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":14,
+    "column":"review_pros",
+    "text":"4 day weeks, good benefits. OT usually available",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":14,
+    "column":"summary",
+    "text":"Not the worst",
+    "zero_shot_labels":[
+      "bathroom_access"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "bathroom_access"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":15,
+    "column":"review_cons",
+    "text":"No cons to my knowledge.",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      2
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":15,
+    "column":"review_pros",
+    "text":"A good reference for previous work.",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      18
+    ],
+    "bertopic_theme_labels":[
+      "work_pace",
+      "career_growth",
+      "pay_benefits"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "work_pace",
+      "career_growth",
+      "pay_benefits"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":16,
+    "column":"review_pros",
+    "text":"most of the people were great",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":16,
+    "column":"summary",
+    "text":"worst experience ever",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":16,
+    "column":"advice_to_management",
+    "text":"lose the hiring bias, you know what I mean",
+    "zero_shot_labels":[
+      "management",
+      "bathroom_access"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "management",
+      "bathroom_access"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":17,
+    "column":"summary",
+    "text":"Amazing expirience",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":18,
+    "column":"review_cons",
+    "text":"not for long term job",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":18,
+    "column":"review_pros",
+    "text":"nice to start for students",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      30
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":18,
+    "column":"summary",
+    "text":"Good environment",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      19
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":19,
+    "column":"review_cons",
+    "text":"work can feel repetitive and boring",
+    "zero_shot_labels":[
+      "management",
+      "bathroom_access"
+    ],
+    "bertopic_labels":[
+      1
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "management",
+      "bathroom_access"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":19,
+    "column":"review_pros",
+    "text":"flexible schedule if you are felx",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      10
+    ],
+    "bertopic_theme_labels":[
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":20,
+    "column":"review_cons",
+    "text":"There is favoritism- like any other job.",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      29
+    ],
+    "bertopic_theme_labels":[
+      "workplace_politics",
+      "work_pace",
+      "pay_benefits",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "workplace_politics",
+      "work_pace",
+      "pay_benefits",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":21,
+    "column":"review_cons",
+    "text":"When peak season over it leave you struggling",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      7,
+      9
+    ],
+    "bertopic_theme_labels":[
+      "physical_demand",
+      "work_pace",
+      "pay_benefits",
+      "schedule_flexibility"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "physical_demand",
+      "work_pace",
+      "pay_benefits",
+      "schedule_flexibility"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":21,
+    "column":"summary",
+    "text":"Okay for the most part",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      14
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":21,
+    "column":"advice_to_management",
+    "text":"Get better with scheduling",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      10
+    ],
+    "bertopic_theme_labels":[
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":22,
+    "column":"review_cons",
+    "text":"bit stressful, to be honest, as we have a tight workload in our station.",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      9
+    ],
+    "bertopic_theme_labels":[
+      "physical_demand",
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "physical_demand",
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":22,
+    "column":"review_pros",
+    "text":"Good pay for a process assistant.",
+    "zero_shot_labels":[
+      "pay_benefits"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "pay_benefits"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":22,
+    "column":"summary",
+    "text":"good company to work",
+    "zero_shot_labels":[
+      "career_growth",
+      "culture_people"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "career_growth",
+      "culture_people"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":23,
+    "column":"review_cons",
+    "text":"In dieser FC werden Mitarbeiter und Neueinstellungen wie Nummern behandelt, und sie versuchen, dich loszuwerden, wenn du ihren toxischen Standards nicht mit den niedrigsten Manieren gerecht wirst.",
+    "zero_shot_labels":[
+      "career_growth",
+      "pay_benefits",
+      "culture_people"
+    ],
+    "bertopic_labels":[
+      33
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "career_growth",
+      "pay_benefits",
+      "culture_people"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":23,
+    "column":"summary",
+    "text":"Behandlung von Mitarbeitern",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      25
+    ],
+    "bertopic_theme_labels":[
+      "management"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "management"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":24,
+    "column":"review_cons",
+    "text":"Warehouse (repetitive work and corporation like layout) dull.. but great people and management",
+    "zero_shot_labels":[
+      "work_pace",
+      "career_growth",
+      "culture_people"
+    ],
+    "bertopic_labels":[
+      21
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "work_pace",
+      "career_growth",
+      "culture_people"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":25,
+    "column":"review_cons",
+    "text":"working environment gets a little bit noisy",
+    "zero_shot_labels":[
+      "bathroom_access",
+      "culture_people"
+    ],
+    "bertopic_labels":[
+      1
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "bathroom_access",
+      "culture_people"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":25,
+    "column":"summary",
+    "text":"Its pretty good at working at Amazon",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      3
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":26,
+    "column":"review_pros",
+    "text":"Always hours available, anytime pay",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      10
+    ],
+    "bertopic_theme_labels":[
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":26,
+    "column":"summary",
+    "text":"Avoid working here at all cost",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      0,
+      8
+    ],
+    "bertopic_theme_labels":[
+      "work_pace",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "work_pace",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":28,
+    "column":"review_cons",
+    "text":"Trabajo cansado, fines de semana, no posibilidad de cobrar más",
+    "zero_shot_labels":[
+      "management",
+      "bathroom_access",
+      "career_growth",
+      "pay_benefits",
+      "schedule_flexibility"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "management",
+      "bathroom_access",
+      "career_growth",
+      "pay_benefits",
+      "schedule_flexibility"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":28,
+    "column":"review_pros",
+    "text":"Seguridad, compañerismo, comodidad, rotativos, adaptabilidad",
+    "zero_shot_labels":[
+      "work_pace"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "work_pace"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":28,
+    "column":"summary",
+    "text":"Amazon Fulfillment Center",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      3,
+      13
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":29,
+    "column":"review_cons",
+    "text":"no cons it was easy work people just complain",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      0,
+      18,
+      27
+    ],
+    "bertopic_theme_labels":[
+      "physical_demand",
+      "work_pace",
+      "career_growth",
+      "pay_benefits",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "physical_demand",
+      "work_pace",
+      "career_growth",
+      "pay_benefits",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":29,
+    "column":"summary",
+    "text":"fun",
+    "zero_shot_labels":[
+      "bathroom_access"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "bathroom_access"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":30,
+    "column":"summary",
+    "text":"Fulfillment Center",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      3,
+      13
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":31,
+    "column":"review_cons",
+    "text":"Descanso muy corto, muchos jefes por lo que las ordenes pueden variar de uno a otro y puede confundir al empleado.",
+    "zero_shot_labels":[
+      "pay_benefits",
+      "culture_people"
+    ],
+    "bertopic_labels":[
+      33
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "pay_benefits",
+      "culture_people"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":31,
+    "column":"review_pros",
+    "text":"Buen sueldo, ambiente laboral agradable, respeto por las normas de seguridad",
+    "zero_shot_labels":[
+      "work_pace",
+      "career_growth",
+      "pay_benefits"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "work_pace",
+      "career_growth",
+      "pay_benefits"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":32,
+    "column":"summary",
+    "text":"Amazon Warehouse Associate",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      13,
+      21,
+      26
+    ],
+    "bertopic_theme_labels":[
+      "work_pace",
+      "career_growth",
+      "pay_benefits",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "work_pace",
+      "career_growth",
+      "pay_benefits",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":33,
+    "column":"review_pros",
+    "text":"Good benefits, decent time off opportunities. Automatic hire without an interview.",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":34,
+    "column":"summary",
+    "text":"amzn",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      2
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":35,
+    "column":"review_cons",
+    "text":"Biased management Work like robots No growth\/opportunities",
+    "zero_shot_labels":[
+      "management",
+      "career_growth"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "management",
+      "career_growth"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":36,
+    "column":"review_pros",
+    "text":"It was close to home",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      19
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":36,
+    "column":"summary",
+    "text":"Amazon Warehouse",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      13
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":37,
+    "column":"review_cons",
+    "text":"very loud noise in Fulfillment center",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      1,
+      3
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":37,
+    "column":"review_pros",
+    "text":"Good experience for fresh college graduate",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":37,
+    "column":"summary",
+    "text":"Good experience",
+    "zero_shot_labels":[
+      "bathroom_access"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "bathroom_access"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":38,
+    "column":"review_cons",
+    "text":"#NAME?",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":38,
+    "column":"review_pros",
+    "text":"#NAME?",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":39,
+    "column":"review_cons",
+    "text":"Quiet racist because most employee is belong from one group or race",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      32
+    ],
+    "bertopic_theme_labels":[
+      "physical_demand",
+      "work_pace",
+      "career_growth",
+      "pay_benefits",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "physical_demand",
+      "work_pace",
+      "career_growth",
+      "pay_benefits",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":39,
+    "column":"summary",
+    "text":"Inbound Receiving",
+    "zero_shot_labels":[
+      "career_growth",
+      "pay_benefits"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "career_growth",
+      "pay_benefits"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":40,
+    "column":"review_cons",
+    "text":"Mandatory extra time is required",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      10,
+      15
+    ],
+    "bertopic_theme_labels":[
+      "bathroom_access",
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "bathroom_access",
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":40,
+    "column":"summary",
+    "text":"Satisfied",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      14
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":42,
+    "column":"review_cons",
+    "text":"Contractual basis hiring based on business need",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":42,
+    "column":"review_pros",
+    "text":"Attractive pay , Employee Benefits",
+    "zero_shot_labels":[
+      "work_pace",
+      "pay_benefits"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "work_pace",
+      "pay_benefits"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":42,
+    "column":"summary",
+    "text":"Good salary and benefits",
+    "zero_shot_labels":[
+      "pay_benefits"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "pay_benefits"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":43,
+    "column":"review_cons",
+    "text":"Salario no esta mal, pero se podría mejorar mucho más para el trabajo que se hace allí. Horarios rotativos (no te permite crear hábitos saludables ya que constantemente estás cambiando tu rutina diaria). Trabajo fines de semana. Trabajo muy repetitivo..",
+    "zero_shot_labels":[
+      "work_pace",
+      "career_growth",
+      "pay_benefits",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "work_pace",
+      "career_growth",
+      "pay_benefits",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":43,
+    "column":"review_pros",
+    "text":"Muy Buenos beneficios. Exelente ambiente de trabajo. Ambiente de trabajo muy seguro. Posibilidad de hacer carrera dentro de la empresa.",
+    "zero_shot_labels":[
+      "work_pace",
+      "career_growth",
+      "pay_benefits",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "work_pace",
+      "career_growth",
+      "pay_benefits",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":43,
+    "column":"summary",
+    "text":"Muy buena opción de trabajo.",
+    "zero_shot_labels":[
+      "career_growth",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "bertopic_labels":[
+      30
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "career_growth",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":43,
+    "column":"advice_to_management",
+    "text":"Tener coche propio ya que no hay manera de trasladarse en transporte público.",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      9
+    ],
+    "bertopic_theme_labels":[
+      "physical_demand",
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "physical_demand",
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":44,
+    "column":"summary",
+    "text":"culture terrible",
+    "zero_shot_labels":[
+      "management",
+      "bathroom_access"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "management",
+      "bathroom_access"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":46,
+    "column":"review_cons",
+    "text":"Extra shifts are never available",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      23
+    ],
+    "bertopic_theme_labels":[
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":46,
+    "column":"review_pros",
+    "text":"Room to excel in your position",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      8
+    ],
+    "bertopic_theme_labels":[
+      "work_pace",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "work_pace",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":47,
+    "column":"review_cons",
+    "text":"Could be moved around a lot depending on different departments and sometimes hard to find shifts that you want to work in",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      15,
+      24,
+      33
+    ],
+    "bertopic_theme_labels":[
+      "physical_demand",
+      "bathroom_access",
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "physical_demand",
+      "bathroom_access",
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":47,
+    "column":"summary",
+    "text":"Not bad",
+    "zero_shot_labels":[
+      "bathroom_access"
+    ],
+    "bertopic_labels":[
+      28
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "bathroom_access"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":48,
+    "column":"summary",
+    "text":"Review of Fulfillment Centre at St. Thomas, ON",
+    "zero_shot_labels":[
+      "pay_benefits"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "pay_benefits"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":49,
+    "column":"review_cons",
+    "text":"Then again.. this company might've contributed alot to why I needed so much time off lmao",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      31
+    ],
+    "bertopic_theme_labels":[
+      "management",
+      "work_pace",
+      "pay_benefits",
+      "schedule_flexibility"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "management",
+      "work_pace",
+      "pay_benefits",
+      "schedule_flexibility"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":49,
+    "column":"review_pros",
+    "text":"I got plenty of time off for mental stuff when I needed it when other places would have fired me",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      31
+    ],
+    "bertopic_theme_labels":[
+      "management",
+      "work_pace",
+      "pay_benefits",
+      "schedule_flexibility"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "management",
+      "work_pace",
+      "pay_benefits",
+      "schedule_flexibility"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":49,
+    "column":"summary",
+    "text":"Too monotonous for me.",
+    "zero_shot_labels":[
+      "management",
+      "bathroom_access"
+    ],
+    "bertopic_labels":[
+      2
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "management",
+      "bathroom_access"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":49,
+    "column":"advice_to_management",
+    "text":"I understood the safety risk thing but the rule against having SOMETHING to distract you from the noise in your head for 10-11 hrs day after day when you're someone like me was kinda rough. Almost torturous. Just let people listen to music, man. lol",
+    "zero_shot_labels":[
+      "bathroom_access"
+    ],
+    "bertopic_labels":[
+      1
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "bathroom_access"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":50,
+    "column":"review_cons",
+    "text":"Became repetitive at some point.",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      1
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":50,
+    "column":"review_pros",
+    "text":"Great experience because I got to see the warehouse built from ground up.",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      21
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":50,
+    "column":"summary",
+    "text":"It was alright.",
+    "zero_shot_labels":[
+      "bathroom_access"
+    ],
+    "bertopic_labels":[
+      14
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "bathroom_access"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":51,
+    "column":"review_pros",
+    "text":"A bit of learning if you are at the right place and the right team or assigned the right team member as a mentor.",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      25
+    ],
+    "bertopic_theme_labels":[
+      "management"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "management"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":52,
+    "column":"review_cons",
+    "text":"Cons low pay no insurance temp service position",
+    "zero_shot_labels":[
+      "management",
+      "bathroom_access",
+      "pay_benefits"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "management",
+      "bathroom_access",
+      "pay_benefits"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":52,
+    "column":"summary",
+    "text":"Pros and cons",
+    "zero_shot_labels":[
+      "career_growth"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "career_growth"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":53,
+    "column":"review_pros",
+    "text":"Stocks given as bonuses, but they take 3-4 years to fully vest so can be a negative.",
+    "zero_shot_labels":[
+      "bathroom_access"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "bathroom_access"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":54,
+    "column":"review_cons",
+    "text":"physically demanding only care about rates",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      6
+    ],
+    "bertopic_theme_labels":[
+      "physical_demand",
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "physical_demand",
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":54,
+    "column":"summary",
+    "text":"Monotonous",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      2
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":55,
+    "column":"review_cons",
+    "text":"Repetitive tasks can be exhausting",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      1
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":57,
+    "column":"summary",
+    "text":"Former Amazon Warehouse employee",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      13
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":58,
+    "column":"review_cons",
+    "text":"Too much competition sometimes you gotta lower your prices so much to get more deal but not good profit",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      30
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":58,
+    "column":"review_pros",
+    "text":"Flexible schedule adjust your time",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      10
+    ],
+    "bertopic_theme_labels":[
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":58,
+    "column":"summary",
+    "text":"Good income",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":59,
+    "column":"review_cons",
+    "text":"Heavy lifting . Sometimes can be stressful",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      6,
+      24
+    ],
+    "bertopic_theme_labels":[
+      "physical_demand",
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "physical_demand",
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":60,
+    "column":"review_cons",
+    "text":"They can get rid of you whenever they want.",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      30
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":61,
+    "column":"review_cons",
+    "text":"demande un investissement personnel important,",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":61,
+    "column":"review_pros",
+    "text":"Très bonne école salaires généreux et CB avantageux",
+    "zero_shot_labels":[
+      "work_pace",
+      "career_growth",
+      "pay_benefits",
+      "culture_people"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "work_pace",
+      "career_growth",
+      "pay_benefits",
+      "culture_people"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":61,
+    "column":"summary",
+    "text":"Super expérience",
+    "zero_shot_labels":[
+      "bathroom_access"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "bathroom_access"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":62,
+    "column":"review_cons",
+    "text":"Die Security nervt ( ich weiß jemand von denen hat einen Sender ) von dem Magnet Tor wo man rein und raus geht 🤔.... Das Tor hat sogar dann gepiepst als ich 0 % Metal an hatte 😪",
+    "zero_shot_labels":[
+      "pay_benefits"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "pay_benefits"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":62,
+    "column":"summary",
+    "text":"Befristet für 4 Monate",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":62,
+    "column":"advice_to_management",
+    "text":"Ehrliche Security Mitarbeiter anstellen",
+    "zero_shot_labels":[
+      "work_pace"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "work_pace"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":63,
+    "column":"review_cons",
+    "text":"#NAME?",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":63,
+    "column":"review_pros",
+    "text":"#NAME?",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":63,
+    "column":"summary",
+    "text":"Fulfillment worker",
+    "zero_shot_labels":[
+      "work_pace",
+      "career_growth",
+      "pay_benefits",
+      "culture_people"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "work_pace",
+      "career_growth",
+      "pay_benefits",
+      "culture_people"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":64,
+    "column":"review_pros",
+    "text":"Growth &amp; Development Relationships Innovation Fun The Actual Work is Awesome",
+    "zero_shot_labels":[
+      "culture_people"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "culture_people"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":64,
+    "column":"summary",
+    "text":"Senior Program Manager | Lean Methodologies | Learning &amp; Quality Excellence | Driving Operational Efficiency",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      16
+    ],
+    "bertopic_theme_labels":[
+      "management",
+      "workplace_politics",
+      "work_pace",
+      "career_growth",
+      "culture_people"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "management",
+      "workplace_politics",
+      "work_pace",
+      "career_growth",
+      "culture_people"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":65,
+    "column":"review_cons",
+    "text":"I don’t think there is any downside",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      28,
+      30
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":65,
+    "column":"summary",
+    "text":"Good",
+    "zero_shot_labels":[
+      "bathroom_access"
+    ],
+    "bertopic_labels":[
+      19
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "bathroom_access"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":66,
+    "column":"summary",
+    "text":"High Pressure to Perform, Difficult to maintain Safety Standards",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      6
+    ],
+    "bertopic_theme_labels":[
+      "physical_demand",
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "physical_demand",
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":66,
+    "column":"advice_to_management",
+    "text":"Your HR is so protective you're losing connection with your workers, and you should allow unions so that people feel safe to work for you and build a career.",
+    "zero_shot_labels":[
+      "management",
+      "career_growth"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "management",
+      "career_growth"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":67,
+    "column":"summary",
+    "text":"Good",
+    "zero_shot_labels":[
+      "bathroom_access"
+    ],
+    "bertopic_labels":[
+      19
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "bathroom_access"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":68,
+    "column":"review_cons",
+    "text":"Not being able to train well their employees",
+    "zero_shot_labels":[
+      "management"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "management"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":68,
+    "column":"review_pros",
+    "text":"Good pay, shift options and benefits",
+    "zero_shot_labels":[
+      "pay_benefits"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "pay_benefits"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":68,
+    "column":"summary",
+    "text":"Not proper training",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":69,
+    "column":"review_cons",
+    "text":"There was a decent bit of people up there that didn’t speak much English and it would be hard to communicate with them sometimes, but everyone was helpful when needed.",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      16,
+      24,
+      31
+    ],
+    "bertopic_theme_labels":[
+      "physical_demand",
+      "management",
+      "workplace_politics",
+      "work_pace",
+      "career_growth",
+      "pay_benefits",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "physical_demand",
+      "management",
+      "workplace_politics",
+      "work_pace",
+      "career_growth",
+      "pay_benefits",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":70,
+    "column":"summary",
+    "text":"HR Partner Intern at Amazon",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      13
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":71,
+    "column":"summary",
+    "text":"Good, not great",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      28
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":72,
+    "column":"review_cons",
+    "text":"overwork the interns like an associate if you don't differentiate yourself or advocate for work",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      13,
+      21,
+      26
+    ],
+    "bertopic_theme_labels":[
+      "work_pace",
+      "career_growth",
+      "pay_benefits",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "work_pace",
+      "career_growth",
+      "pay_benefits",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":72,
+    "column":"review_pros",
+    "text":"hands on work with real experience managing associates",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":72,
+    "column":"summary",
+    "text":"You get out what you put in",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":74,
+    "column":"review_cons",
+    "text":"They ask for difficult targets. There are some internal politics that still exist.",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      12,
+      13
+    ],
+    "bertopic_theme_labels":[
+      "workplace_politics"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "workplace_politics"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":74,
+    "column":"review_pros",
+    "text":"They provide a healthy salary. Every six months a salary hike and good benefits.",
+    "zero_shot_labels":[
+      "work_pace",
+      "pay_benefits"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "work_pace",
+      "pay_benefits"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":74,
+    "column":"summary",
+    "text":"Good salary but difficult targets",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":74,
+    "column":"advice_to_management",
+    "text":"Listen to your employees",
+    "zero_shot_labels":[
+      "culture_people"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "culture_people"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":75,
+    "column":"review_cons",
+    "text":"Heavy work load, long shifts",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      9
+    ],
+    "bertopic_theme_labels":[
+      "physical_demand",
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "physical_demand",
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":75,
+    "column":"summary",
+    "text":"Amazon job",
+    "zero_shot_labels":[
+      "career_growth",
+      "culture_people"
+    ],
+    "bertopic_labels":[
+      3
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "career_growth",
+      "culture_people"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":76,
+    "column":"review_cons",
+    "text":"shift patterns, break timings, team leads",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":77,
+    "column":"review_pros",
+    "text":"Was a job that paid the bills. Makes you really appreciate working somewhere else",
+    "zero_shot_labels":[
+      "pay_benefits"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "pay_benefits"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":78,
+    "column":"review_pros",
+    "text":"If you want to have a smooth start at work, I think it's a good idea",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      28,
+      30
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":78,
+    "column":"summary",
+    "text":"It's not a technical job.",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      0
+    ],
+    "bertopic_theme_labels":[
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":79,
+    "column":"review_cons",
+    "text":"El metro tarda mucho en llegar al prat",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      9
+    ],
+    "bertopic_theme_labels":[
+      "physical_demand",
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "physical_demand",
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":79,
+    "column":"summary",
+    "text":"Sueldo base Amazon técnico RME",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      3
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":80,
+    "column":"summary",
+    "text":"It's a good beginner job",
+    "zero_shot_labels":[
+      "career_growth"
+    ],
+    "bertopic_labels":[
+      30
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "career_growth"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":81,
+    "column":"review_pros",
+    "text":"Fast paced, challenging and great learning opportunities; great overall benefits from day 1",
+    "zero_shot_labels":[
+      "work_pace"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "work_pace"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":81,
+    "column":"summary",
+    "text":"Great benefits on sign in but deteriorate rapidly after first year",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      11
+    ],
+    "bertopic_theme_labels":[
+      "pay_benefits"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "pay_benefits"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":83,
+    "column":"review_cons",
+    "text":"Es gibt keine Kontras für der Arbeit",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      0
+    ],
+    "bertopic_theme_labels":[
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":83,
+    "column":"summary",
+    "text":"Amazing",
+    "zero_shot_labels":[
+      "bathroom_access"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "bathroom_access"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":84,
+    "column":"review_cons",
+    "text":"No consideration of human feeling within the workplace",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      29
+    ],
+    "bertopic_theme_labels":[
+      "workplace_politics",
+      "work_pace",
+      "pay_benefits",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "workplace_politics",
+      "work_pace",
+      "pay_benefits",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":84,
+    "column":"review_pros",
+    "text":"Develops a strong work ethic for employees",
+    "zero_shot_labels":[
+      "career_growth"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "career_growth"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":84,
+    "column":"summary",
+    "text":"Good place to learn",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      8,
+      19
+    ],
+    "bertopic_theme_labels":[
+      "work_pace",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "work_pace",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":85,
+    "column":"review_cons",
+    "text":"Can't get rehired. They aren't hiring now, or for the last while",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":85,
+    "column":"review_pros",
+    "text":"I made a mistake leaving, never should have. Hard job to do, but well worth it.",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      24,
+      31
+    ],
+    "bertopic_theme_labels":[
+      "physical_demand",
+      "management",
+      "work_pace",
+      "pay_benefits",
+      "schedule_flexibility"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "physical_demand",
+      "management",
+      "work_pace",
+      "pay_benefits",
+      "schedule_flexibility"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":85,
+    "column":"advice_to_management",
+    "text":"Eliminate the hiring freeze.",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":86,
+    "column":"review_cons",
+    "text":"They work you like a dog, regardless of age or ability. Their retention rate is ridiculous, and their managers always quit or are moved around.",
+    "zero_shot_labels":[
+      "management",
+      "bathroom_access",
+      "culture_people"
+    ],
+    "bertopic_labels":[
+      33
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "management",
+      "bathroom_access",
+      "culture_people"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":86,
+    "column":"summary",
+    "text":"Don't get too comfortable",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      1
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":87,
+    "column":"review_pros",
+    "text":"Can work with friends and can sometimes take your time. The job comes with sOME benefits",
+    "zero_shot_labels":[
+      "work_pace",
+      "career_growth",
+      "pay_benefits",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "work_pace",
+      "career_growth",
+      "pay_benefits",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":88,
+    "column":"review_cons",
+    "text":"Receptive Brain mush Boring Physically and mentally draining",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":88,
+    "column":"summary",
+    "text":"Rating",
+    "zero_shot_labels":[
+      "bathroom_access"
+    ],
+    "bertopic_labels":[
+      2
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "bathroom_access"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":89,
+    "column":"review_cons",
+    "text":"Big loads hard hours long",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      9
+    ],
+    "bertopic_theme_labels":[
+      "physical_demand",
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "physical_demand",
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":89,
+    "column":"summary",
+    "text":"Amazing company",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":89,
+    "column":"advice_to_management",
+    "text":"Be kind",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      14
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":90,
+    "column":"summary",
+    "text":"Heavy lifting",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      6,
+      24
+    ],
+    "bertopic_theme_labels":[
+      "physical_demand",
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "physical_demand",
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":91,
+    "column":"summary",
+    "text":"Fulfillment Center Warehouse Associate Review – Amazon MTN1, Wilmington",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      13,
+      21,
+      26
+    ],
+    "bertopic_theme_labels":[
+      "work_pace",
+      "career_growth",
+      "pay_benefits",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "work_pace",
+      "career_growth",
+      "pay_benefits",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":92,
+    "column":"summary",
+    "text":"It was terrible",
+    "zero_shot_labels":[
+      "management",
+      "bathroom_access"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "management",
+      "bathroom_access"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":92,
+    "column":"advice_to_management",
+    "text":"Stop flirting with employees and trying to get your way.",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":93,
+    "column":"review_pros",
+    "text":"The job is repetitive, relatively easy to learn. HR is onsite and helpful.",
+    "zero_shot_labels":[
+      "career_growth"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "career_growth"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":93,
+    "column":"summary",
+    "text":"Good Part Time opportunity",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":94,
+    "column":"summary",
+    "text":"MCO1 Stow",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      2
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":94,
+    "column":"advice_to_management",
+    "text":"stowers for waterspiders should not have such an indirect role -- they really do need just a little bit more direction\/labor tracking.",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":95,
+    "column":"review_cons",
+    "text":"The flex up \/ flex down thing here can be really annoying.",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      1,
+      24
+    ],
+    "bertopic_theme_labels":[
+      "physical_demand",
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "physical_demand",
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":95,
+    "column":"review_pros",
+    "text":"It pays the bills I guess.",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      5
+    ],
+    "bertopic_theme_labels":[
+      "work_pace",
+      "pay_benefits",
+      "schedule_flexibility"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "work_pace",
+      "pay_benefits",
+      "schedule_flexibility"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":95,
+    "column":"summary",
+    "text":"Its okay",
+    "zero_shot_labels":[
+      "bathroom_access"
+    ],
+    "bertopic_labels":[
+      14
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "bathroom_access"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":96,
+    "column":"review_pros",
+    "text":"Work on your own terms",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      27
+    ],
+    "bertopic_theme_labels":[
+      "physical_demand",
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "physical_demand",
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":96,
+    "column":"advice_to_management",
+    "text":"Management keeps rotating",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":97,
+    "column":"review_pros",
+    "text":"Very good and nice culture",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      19
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":97,
+    "column":"summary",
+    "text":"unkn",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      2
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":98,
+    "column":"review_cons",
+    "text":"The standing for a long period of times and short lunches",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      15
+    ],
+    "bertopic_theme_labels":[
+      "bathroom_access",
+      "schedule_flexibility"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "bathroom_access",
+      "schedule_flexibility"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":98,
+    "column":"review_pros",
+    "text":"The benefits starts on day1",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      11
+    ],
+    "bertopic_theme_labels":[
+      "pay_benefits"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "pay_benefits"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":98,
+    "column":"advice_to_management",
+    "text":"Stay off the cat walk",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      1
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":99,
+    "column":"summary",
+    "text":"Wasn’t the greatest",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":100,
+    "column":"summary",
+    "text":"Not worth for the weather and long shifts",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      9,
+      31
+    ],
+    "bertopic_theme_labels":[
+      "physical_demand",
+      "management",
+      "work_pace",
+      "pay_benefits",
+      "schedule_flexibility"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "physical_demand",
+      "management",
+      "work_pace",
+      "pay_benefits",
+      "schedule_flexibility"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":100,
+    "column":"advice_to_management",
+    "text":"Don't tell your incoming employees that you'll offer bonuses and then say sike when they get hired",
+    "zero_shot_labels":[
+      "pay_benefits"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "pay_benefits"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":101,
+    "column":"review_cons",
+    "text":"As a part time you only get 15 mins break",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      15
+    ],
+    "bertopic_theme_labels":[
+      "bathroom_access",
+      "schedule_flexibility"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "bathroom_access",
+      "schedule_flexibility"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":102,
+    "column":"review_cons",
+    "text":"Be ready to stand for the whole shift",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      7,
+      23
+    ],
+    "bertopic_theme_labels":[
+      "work_pace",
+      "pay_benefits",
+      "schedule_flexibility"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "work_pace",
+      "pay_benefits",
+      "schedule_flexibility"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":102,
+    "column":"review_pros",
+    "text":"You will gain alot of knowledge",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      18
+    ],
+    "bertopic_theme_labels":[
+      "work_pace",
+      "career_growth",
+      "pay_benefits"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "work_pace",
+      "career_growth",
+      "pay_benefits"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":103,
+    "column":"review_cons",
+    "text":"Small department, not a lot of room to move up without moving.",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      8,
+      21
+    ],
+    "bertopic_theme_labels":[
+      "work_pace",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "work_pace",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":103,
+    "column":"review_pros",
+    "text":"Mutiple time off options. Above average health insurance options.",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":103,
+    "column":"summary",
+    "text":"Great Benefits",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      11
+    ],
+    "bertopic_theme_labels":[
+      "pay_benefits"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "pay_benefits"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":104,
+    "column":"review_cons",
+    "text":"Repetitive work Inappropriate rules Partiality",
+    "zero_shot_labels":[
+      "bathroom_access"
+    ],
+    "bertopic_labels":[
+      1
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "bathroom_access"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":105,
+    "column":"review_cons",
+    "text":"The cons are the same as the pros, but this website doesn't allow me to copy the same response.",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      2
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":105,
+    "column":"review_pros",
+    "text":"lots of overtime. Worked 60hours\/week",
+    "zero_shot_labels":[
+      "work_pace",
+      "career_growth",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "work_pace",
+      "career_growth",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":105,
+    "column":"summary",
+    "text":"Physically Demanding job",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      6
+    ],
+    "bertopic_theme_labels":[
+      "physical_demand",
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "physical_demand",
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":106,
+    "column":"review_cons",
+    "text":"Physically tiring Poor Training Not enough benefits",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":107,
+    "column":"review_cons",
+    "text":"Cold warehouse. Lonely isolating job",
+    "zero_shot_labels":[
+      "management",
+      "bathroom_access"
+    ],
+    "bertopic_labels":[
+      21
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "management",
+      "bathroom_access"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":107,
+    "column":"review_pros",
+    "text":"Good managers, a lot of overtime available",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      16
+    ],
+    "bertopic_theme_labels":[
+      "management",
+      "workplace_politics",
+      "work_pace",
+      "career_growth",
+      "culture_people"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "management",
+      "workplace_politics",
+      "work_pace",
+      "career_growth",
+      "culture_people"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":107,
+    "column":"summary",
+    "text":"Cold",
+    "zero_shot_labels":[
+      "management",
+      "bathroom_access"
+    ],
+    "bertopic_labels":[
+      21
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "management",
+      "bathroom_access"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":108,
+    "column":"review_cons",
+    "text":"Lot of internal politics in the Amazon warehouses",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      12,
+      13
+    ],
+    "bertopic_theme_labels":[
+      "workplace_politics"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "workplace_politics"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":109,
+    "column":"review_cons",
+    "text":"Temperature is a little chilly.",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":109,
+    "column":"review_pros",
+    "text":"Good place to start a warehouse job.",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      8,
+      19,
+      21
+    ],
+    "bertopic_theme_labels":[
+      "work_pace",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "work_pace",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":110,
+    "column":"review_cons",
+    "text":"Lots of turn over. Monotonous",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      1
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":110,
+    "column":"summary",
+    "text":"Boring",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":111,
+    "column":"review_cons",
+    "text":"Some jobs can get overwhelming",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":111,
+    "column":"review_pros",
+    "text":"They have really good benefits",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      11,
+      17
+    ],
+    "bertopic_theme_labels":[
+      "pay_benefits"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "pay_benefits"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":111,
+    "column":"summary",
+    "text":"Amazon",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      3,
+      13
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":113,
+    "column":"summary",
+    "text":"Good money, hardwork",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      26
+    ],
+    "bertopic_theme_labels":[
+      "work_pace",
+      "career_growth",
+      "pay_benefits",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "work_pace",
+      "career_growth",
+      "pay_benefits",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":115,
+    "column":"review_cons",
+    "text":"Their rate per hour is slightly unreasonable due to the fact if the items are heavy in total it’s harder to walk around while pushing the heavy cart.",
+    "zero_shot_labels":[
+      "bathroom_access",
+      "work_pace",
+      "pay_benefits"
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "bathroom_access",
+      "work_pace",
+      "pay_benefits"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":115,
+    "column":"review_pros",
+    "text":"Simple work is required of you.",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      27
+    ],
+    "bertopic_theme_labels":[
+      "physical_demand",
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "physical_demand",
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":115,
+    "column":"summary",
+    "text":"Not Bad",
+    "zero_shot_labels":[
+      "bathroom_access"
+    ],
+    "bertopic_labels":[
+      28
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "bathroom_access"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":116,
+    "column":"summary",
+    "text":"Good benefits bad work culture",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      17,
+      28
+    ],
+    "bertopic_theme_labels":[
+      "pay_benefits"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "pay_benefits"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":116,
+    "column":"advice_to_management",
+    "text":"We are humans with our own lives outside of work. We are somebody’s child, wife, husband, father, mother or grandparent. We are not robots or machines to use and toss away whenever you feel like it. To some of us Amazon is one of our only choices to make a living for our families.",
+    "zero_shot_labels":[
+      "bathroom_access",
+      "culture_people"
+    ],
+    "bertopic_labels":[
+      13
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "bathroom_access",
+      "culture_people"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":117,
+    "column":"review_cons",
+    "text":"Only care about the numbers",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":117,
+    "column":"summary",
+    "text":"Amazon",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      3,
+      13
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":118,
+    "column":"summary",
+    "text":"Amazon review",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      3
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":119,
+    "column":"review_cons",
+    "text":"Physical demands Management challenges Monotonous tasks High turnover rates Fast spaced environment",
+    "zero_shot_labels":[
+      "work_pace"
+    ],
+    "bertopic_labels":[
+      1
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "work_pace"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":120,
+    "column":"review_cons",
+    "text":"From what I've heard they treat ya like a number or a robot",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      33
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":121,
+    "column":"review_cons",
+    "text":"The work is very physically demanding",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      6,
+      9
+    ],
+    "bertopic_theme_labels":[
+      "physical_demand",
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "physical_demand",
+      "work_pace",
+      "schedule_flexibility"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":121,
+    "column":"summary",
+    "text":"Great place to start oit",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      8,
+      21
+    ],
+    "bertopic_theme_labels":[
+      "work_pace",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "work_pace",
+      "schedule_flexibility",
+      "culture_people"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":122,
+    "column":"review_cons",
+    "text":"Too much heat and a lot of noise",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      1
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":122,
+    "column":"summary",
+    "text":"Salary at Amazon",
+    "zero_shot_labels":[
+      "pay_benefits"
+    ],
+    "bertopic_labels":[
+      3
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "pay_benefits"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":123,
+    "column":"review_cons",
+    "text":"politics and partiality play a major role",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      12
+    ],
+    "bertopic_theme_labels":[
+      "workplace_politics"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "workplace_politics"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":123,
+    "column":"summary",
+    "text":"nothign",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      2
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":124,
+    "column":"review_cons",
+    "text":"Extremely physical. Employees treated as machine sometimes.",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":true,
+    "bertopic_mapping_gap":false
+  },
+  {
+    "review_id":124,
+    "column":"summary",
+    "text":"General",
+    "zero_shot_labels":[
+      "bathroom_access"
+    ],
+    "bertopic_labels":[
+      2
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "bathroom_access"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":125,
+    "column":"summary",
+    "text":"Review",
+    "zero_shot_labels":[
+      "bathroom_access"
+    ],
+    "bertopic_labels":[
+      2
+    ],
+    "bertopic_theme_labels":[
+
+    ],
+    "zero_shot_labels_with_manual":[
+      "bathroom_access"
+    ],
+    "bertopic_themes_with_manual":[
+
+    ],
+    "zero_shot_label_source":"model",
+    "bertopic_label_source":"needs_manual_label",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":true
+  },
+  {
+    "review_id":126,
+    "column":"summary",
+    "text":"Nepotism and Ethnocentrism",
+    "zero_shot_labels":[
+
+    ],
+    "bertopic_labels":[
+      12
+    ],
+    "bertopic_theme_labels":[
+      "workplace_politics"
+    ],
+    "zero_shot_labels_with_manual":[
+
+    ],
+    "bertopic_themes_with_manual":[
+      "workplace_politics"
+    ],
+    "zero_shot_label_source":"needs_manual_label",
+    "bertopic_label_source":"model",
+    "needs_field_confirmation":false,
+    "requires_new_manual_label":true,
+    "bertopic_no_discovered_topic":false,
+    "bertopic_mapping_gap":false
+  }
+]
