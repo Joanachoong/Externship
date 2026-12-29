@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="324pt" height="324pt" viewBox="0 0 324 324" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>Glassdoor Advice to management: Sentiment</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Glassdoor Advice to management: Sentiment</dc:title>
+    <dc:description>37 nonblank entries · 90 missing text entries excluded</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 324 
+L 324 324 
+L 324 0 
+L 0 0 
+L 0 324 
+z
+" style="fill: none; opacity: 0"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 270.779807 216.845614 
+C 280.14352 198.273785 284.596963 177.609738 283.714231 156.829633 
+C 282.8315 136.049529 276.641668 115.837609 265.736684 98.126786 
+C 254.831699 80.41596 239.570631 65.789411 221.412942 55.645924 
+C 203.255253 45.502437 182.79884 40.176 161.999995 40.176 
+L 162 162 
+z
+" style="fill: #4d8171"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 64.053872 234.440612 
+C 76.421561 251.162823 92.868061 264.442441 111.820562 273.009505 
+C 130.773063 281.57657 151.6075 285.148994 172.331418 283.385128 
+C 193.055338 281.621263 212.98634 274.579183 230.218383 262.93235 
+C 247.450423 251.285517 261.416094 235.417443 270.779807 216.845614 
+L 162 162 
+z
+" style="fill: #b5c0bf"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 162.000001 40.176 
+C 139.447153 40.176 117.331203 46.438691 98.126793 58.263309 
+C 78.922388 70.087927 63.37357 87.016366 53.220193 107.154386 
+C 43.066816 127.292407 38.702251 149.859825 40.614872 172.331427 
+C 42.527492 194.80303 50.643195 216.308189 64.053872 234.440612 
+L 162 162 
+z
+" style="fill: #b86d56"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="text_1">
+    <text style="font-weight: 500; font-size: 20px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="236.690411" y="121.530035" transform="rotate(-0 236.690411 121.530035)">32.4%</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 500; font-size: 20px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #20352d" x="169.438611" y="254.916041" transform="rotate(-0 169.438611 254.916041)">32.4%</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 500; font-size: 20px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="83.678541" y="128.029909" transform="rotate(-0 83.678541 128.029909)">35.1%</text>
+   </g>
+  </g>
+ </g>
+</svg>

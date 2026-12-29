@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="324pt" height="324pt" viewBox="0 0 324 324" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>Glassdoor Pros: Theme assignment share</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Glassdoor Pros: Theme assignment share</dc:title>
+    <dc:description>204 assignments across 124 labeled entries · 3 nonblank entries have no theme</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 324 
+L 324 324 
+L 324 0 
+L 0 0 
+L 0 324 
+z
+" style="fill: none; opacity: 0"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 246.805825 249.458899 
+C 264.216143 232.576722 276.195122 210.874205 281.200719 187.145088 
+C 286.206309 163.415969 284.014129 138.724084 274.906332 116.24798 
+C 265.798542 93.771872 250.18348 74.519215 230.071255 60.968367 
+C 209.95903 47.417518 186.251327 40.176 161.999995 40.176 
+L 162 162 
+z
+" style="fill: #d58a45"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 56.497323 222.912007 
+C 65.760889 238.956966 78.563746 252.679282 93.928745 263.031633 
+C 109.293743 273.383984 126.819796 280.096126 145.169255 282.655762 
+C 163.518714 285.215406 182.212568 283.555718 199.824075 277.803393 
+C 217.435582 272.051068 233.504982 262.356262 246.805825 249.458899 
+L 162 162 
+z
+" style="fill: #5f8f78"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 43.855456 132.285474 
+C 40.030368 147.493984 39.177647 163.299001 41.344245 178.830772 
+C 43.510836 194.362542 48.656241 209.330861 56.497323 222.912007 
+L 162 162 
+z
+" style="fill: #7f9bab"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 54.671562 104.365871 
+C 52.30398 108.774874 50.210321 113.325581 48.402496 117.992117 
+C 46.59467 122.658652 45.076113 127.43215 43.855456 132.285474 
+L 162 162 
+z
+" style="fill: #769c95"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 71.970958 79.927726 
+C 68.599467 83.626076 65.459067 87.52867 62.567612 91.613305 
+C 59.676157 95.69794 57.039145 99.956867 54.671562 104.365871 
+L 162 162 
+z
+" style="fill: #b18b9c"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 91.613262 62.567641 
+C 88.039465 65.097477 84.604663 67.818147 81.323801 70.717807 
+C 78.042938 73.617466 74.920793 76.691905 71.970958 79.927726 
+L 162 162 
+z
+" style="fill: #baa463"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 107.698368 52.947626 
+C 104.899015 54.341537 102.154398 55.842712 99.470565 57.447831 
+C 96.786732 59.052951 94.165673 60.760825 91.613262 62.567641 
+L 162 162 
+z
+" style="fill: #b86b55"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 121.511178 47.101166 
+C 119.151746 47.932597 116.818484 48.83651 114.51471 49.811612 
+C 112.210936 50.786714 109.937746 51.832549 107.698368 52.947626 
+L 162 162 
+z
+" style="fill: #57776c"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 135.937813 42.996432 
+C 133.494081 43.531617 131.067384 44.141957 128.661233 44.826564 
+C 126.255082 45.511172 123.870617 46.269728 121.511178 47.101166 
+L 162 162 
+z
+" style="fill: #8f9b65"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 143.313254 41.617726 
+C 142.077302 41.809584 140.844404 42.020451 139.614945 42.250278 
+C 138.385486 42.480105 137.159611 42.728854 135.937813 42.996432 
+L 162 162 
+z
+" style="fill: #6c8eaa"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 150.759523 40.695675 
+C 149.514113 40.811078 148.270555 40.945659 147.029289 41.099358 
+C 145.788023 41.253058 144.549198 41.425876 143.313254 41.617726 
+L 162 162 
+z
+" style="fill: #a56b83"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 158.24849 40.233778 
+C 156.998328 40.272292 155.748804 40.330062 154.50042 40.407061 
+C 153.252037 40.48406 152.004943 40.580272 150.759523 40.695675 
+L 162 162 
+z
+" style="fill: #8c79a6"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 162.00006 40.176 
+C 161.374696 40.176 160.749342 40.180814 160.124052 40.190443 
+C 159.498763 40.200071 158.873557 40.214521 158.24849 40.233778 
+L 162 162 
+z
+" style="fill: #7d83aa"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="text_1">
+    <text style="font-weight: 500; font-size: 20px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="243.292559" y="134.577297" transform="rotate(-0 243.292559 134.577297)">37.7%</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 500; font-size: 20px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="149.881853" y="254.390897" transform="rotate(-0 149.881853 254.390897)">28.9%</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 500; font-size: 20px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="75.127854" y="179.636907" transform="rotate(-0 75.127854 179.636907)">12.3%</text>
+   </g>
+  </g>
+ </g>
+</svg>

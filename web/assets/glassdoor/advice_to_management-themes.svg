@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="324pt" height="324pt" viewBox="0 0 324 324" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>Glassdoor Advice to management: Theme assignment share</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Glassdoor Advice to management: Theme assignment share</dc:title>
+    <dc:description>15 assignments across 11 labeled entries · 26 nonblank entries have no theme</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 324 
+L 324 324 
+L 324 0 
+L 0 0 
+L 0 324 
+z
+" style="fill: none; opacity: 0"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 277.861512 124.354316 
+C 269.91276 99.890565 254.416456 78.561742 233.60635 63.442313 
+C 212.796243 48.322883 187.722703 40.176 161.999995 40.176 
+L 162 162 
+z
+" style="fill: #8c79a6"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 267.502677 222.912007 
+C 276.038561 208.127417 281.37215 191.712336 283.156638 174.734083 
+C 284.941118 157.755829 283.136982 140.590539 277.861512 124.354316 
+L 162 162 
+z
+" style="fill: #d58a45"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 187.328615 281.161856 
+C 204.02733 277.612436 219.794977 270.592234 233.606335 260.557702 
+C 247.417689 250.52317 258.966793 237.696597 267.502677 222.912007 
+L 162 162 
+z
+" style="fill: #b86b55"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 90.393629 260.557673 
+C 104.204983 270.592212 119.97263 277.612428 136.671345 281.161849 
+C 153.37006 284.71127 170.6299 284.71127 187.328615 281.161856 
+L 162 162 
+z
+" style="fill: #57776c"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 40.843362 174.734079 
+C 42.62785 191.712329 47.961439 208.127421 56.497323 222.912007 
+C 65.033207 237.696597 76.582282 250.523134 90.393629 260.557673 
+L 162 162 
+z
+" style="fill: #b18b9c"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 46.138488 124.354316 
+C 43.507924 132.450362 41.733181 140.799876 40.843362 149.265928 
+C 39.953544 157.731981 39.953544 166.268027 40.843362 174.734079 
+L 162 162 
+z
+" style="fill: #7d83aa"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 71.467119 80.483838 
+C 65.771018 86.81 60.753658 93.7158 56.497316 101.088004 
+C 52.240974 108.460207 48.769052 116.258273 46.138488 124.354316 
+L 162 162 
+z
+" style="fill: #a56b83"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 112.449715 50.708242 
+C 104.67299 54.170665 97.280528 58.438705 90.393621 63.442334 
+C 83.506715 68.445964 77.16322 74.157676 71.467119 80.483838 
+L 162 162 
+z
+" style="fill: #769c95"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 162.000001 40.176 
+C 153.487316 40.176 144.998059 41.068258 136.671396 42.838144 
+C 128.344733 44.608029 120.226441 47.245818 112.449715 50.708242 
+L 162 162 
+z
+" style="fill: #8f9b65"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="text_1">
+    <text style="font-weight: 500; font-size: 20px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="213.556566" y="96.557211" transform="rotate(-0 213.556566 96.557211)">20.0%</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 500; font-size: 20px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="249.232777" y="176.687288" transform="rotate(-0 249.232777 176.687288)">13.3%</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 500; font-size: 20px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="213.556566" y="238.480289" transform="rotate(-0 213.556566 238.480289)">13.3%</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 500; font-size: 20px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="143.763369" y="253.315281" transform="rotate(-0 143.763369 253.315281)">13.3%</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 500; font-size: 20px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="86.038063" y="211.375375" transform="rotate(-0 86.038063 211.375375)">13.3%</text>
+   </g>
+  </g>
+ </g>
+</svg>

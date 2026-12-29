@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="324pt" height="324pt" viewBox="0 0 324 324" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>Glassdoor Cons: Theme assignment share</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Glassdoor Cons: Theme assignment share</dc:title>
+    <dc:description>188 assignments across 125 labeled entries · 2 nonblank entries have no theme</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 324 
+L 324 324 
+L 324 0 
+L 0 0 
+L 0 324 
+z
+" style="fill: none; opacity: 0"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 264.68451 96.448654 
+C 253.67346 79.200124 238.491867 65.000844 220.5464 55.166455 
+C 202.600932 45.332065 182.4635 40.176 161.999995 40.176 
+L 162 162 
+z
+" style="fill: #b86b55"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 282.127025 182.262905 
+C 284.617106 167.500686 284.36482 152.405136 281.382853 137.734367 
+C 278.400887 123.063599 272.74001 109.067391 264.68451 96.448654 
+L 162 162 
+z
+" style="fill: #7f9bab"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 243.717677 252.351029 
+C 253.806508 243.226219 262.296102 232.475704 268.833545 220.546392 
+C 275.370989 208.617081 279.864419 195.676601 282.127025 182.262905 
+L 162 162 
+z
+" style="fill: #8c79a6"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 182.262907 282.127025 
+C 193.657233 280.205038 204.720361 276.671628 215.119318 271.633138 
+C 225.518275 266.594647 235.147672 260.102137 243.717677 252.351029 
+L 162 162 
+z
+" style="fill: #baa463"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 118.215514 275.683797 
+C 128.362439 279.591809 138.987073 282.123794 149.805952 283.212179 
+C 160.62483 284.300572 171.540886 283.935606 182.262907 282.127025 
+L 162 162 
+z
+" style="fill: #d58a45"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 66.392606 237.50042 
+C 73.131447 246.033922 80.98255 253.626923 89.736469 260.076853 
+C 98.490387 266.526783 108.068588 271.775785 118.215514 275.683797 
+L 162 162 
+z
+" style="fill: #57776c"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 41.872982 182.262944 
+C 43.568221 192.313031 46.518006 202.110782 50.653121 211.426306 
+C 54.788237 220.74183 60.076079 229.501695 66.392606 237.50042 
+L 162 162 
+z
+" style="fill: #769c95"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 44.504505 129.814658 
+C 42.171588 138.331173 40.771541 147.076153 40.329053 155.89532 
+C 39.886566 164.714488 40.404251 173.555685 41.872982 182.262944 
+L 162 162 
+z
+" style="fill: #8f9b65"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 63.92314 89.736483 
+C 59.49228 95.750091 55.623879 102.158505 52.366855 108.880693 
+C 49.109831 115.602881 46.47796 122.61039 44.504505 129.814658 
+L 162 162 
+z
+" style="fill: #a56b83"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 93.054059 61.563232 
+C 87.456275 65.405892 82.189519 69.709832 77.30886 74.43004 
+C 72.4282 79.150247 67.950701 84.270231 63.92314 89.736483 
+L 162 162 
+z
+" style="fill: #6c8eaa"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 110.720061 51.494551 
+C 107.641923 52.92296 104.624837 54.479342 101.676646 56.159652 
+C 98.728456 57.839962 95.851734 59.642741 93.054059 61.563232 
+L 162 162 
+z
+" style="fill: #7d83aa"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 125.906577 45.645578 
+C 123.313859 46.449844 120.748751 47.340542 118.215543 48.316188 
+C 115.682334 49.291835 113.182447 50.35188 110.720061 51.494551 
+L 162 162 
+z
+" style="fill: #a2bfa5"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 137.734369 42.617147 
+C 135.739315 43.02266 133.754708 43.478123 131.782482 43.983102 
+C 129.810254 44.48808 127.851024 45.042406 125.906577 45.645578 
+L 162 162 
+z
+" style="fill: #b18b9c"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 145.762528 41.262962 
+C 144.417426 41.443862 143.07544 41.647222 141.737133 41.872968 
+C 140.398825 42.098713 139.064384 42.346809 137.734369 42.617147 
+L 162 162 
+z
+" style="fill: #b4a281"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 153.863095 40.448044 
+C 152.508932 40.538693 151.156379 40.651962 149.806002 40.787813 
+C 148.455625 40.923665 147.107612 41.082069 145.762528 41.262962 
+L 162 162 
+z
+" style="fill: #a4a8b5"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 157.929333 40.244031 
+C 157.251117 40.266708 156.573103 40.295041 155.895361 40.329046 
+C 155.217619 40.36305 154.540174 40.402719 153.863095 40.448044 
+L 162 162 
+z
+" style="fill: #5f8f78"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 162.00006 40.176 
+C 161.321475 40.176 160.642873 40.181664 159.964383 40.193006 
+C 159.285893 40.204348 158.607538 40.221354 157.929333 40.244031 
+L 162 162 
+z
+" style="fill: #c3a380"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="text_1">
+    <text style="font-weight: 500; font-size: 20px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="204.153399" y="90.598594" transform="rotate(-0 204.153399 90.598594)">16.0%</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 500; font-size: 20px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="247.955655" y="150.047491" transform="rotate(-0 247.955655 150.047491)">11.7%</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 500; font-size: 20px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="238.920155" y="209.672152" transform="rotate(-0 238.920155 209.672152)">10.6%</text>
+   </g>
+  </g>
+ </g>
+</svg>

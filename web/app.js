@@ -1,12 +1,11 @@
+import { SENTIMENTS as sentiments, validateReport as validateData } from "./report-data.mjs";
+
 "use strict";
 
 (() => {
   const $ = (selector) => document.querySelector(selector);
   const $$ = (selector) => [...document.querySelectorAll(selector)];
-  const fieldIds = ["review_pros", "review_cons", "summary", "advice_to_management"];
-  const sentiments = ["positive", "neutral", "negative"];
-  const methodLabels = { keyword: "Keyword baseline", zero_shot: "Zero-shot", bertopic_mapped: "BERTopic · mapped" };
-  const state = { field: "review_pros", method: "keyword", highlighted: null, data: null };
+  const state = { field: "pros", highlighted: null, data: null };
   const tooltip = $("#chart-tooltip");
   let tooltipOwner = null;
   let activeRequest = null;
@@ -58,32 +57,9 @@
     node.addEventListener("click", () => show(null));
   }
 
-  function validateData(data) {
-    if (!data.meta || !Array.isArray(data.themes) || data.themes.length !== 9 || !Array.isArray(data.ratings) || !Array.isArray(data.distributions)) {
-      throw new Error("The analysis data has an unexpected structure.");
-    }
-    for (const id of fieldIds) {
-      const field = data.fields?.find((item) => item.id === id);
-      if (!field || !Number.isInteger(field.available) || field.available < 0 || !Number.isInteger(field.missing) || field.missing < 0 || field.available + field.missing !== data.meta.reviewCount || !Array.isArray(field.topics)) {
-        throw new Error(`Incomplete results for ${id}.`);
-      }
-      for (const label of sentiments) {
-        if (!Number.isInteger(field.sentiment?.[label]) || field.sentiment[label] < 0) throw new Error(`Invalid sentiment count for ${id}.`);
-      }
-      if (sentiments.reduce((sum, label) => sum + field.sentiment[label], 0) !== field.available) throw new Error(`Sentiment totals do not match ${id}.`);
-      for (const method of Object.keys(methodLabels)) {
-        const rows = data.distributions.filter((row) => row.field === id && row.method === method);
-        if (rows.length !== data.themes.length || new Set(rows.map((row) => row.theme)).size !== data.themes.length) throw new Error(`Incomplete ${method} distribution for ${id}.`);
-        for (const row of rows) {
-          if (!data.themes.some((theme) => theme.id === row.theme) || !Number.isInteger(row.count) || row.count < 0 || row.count > field.available || !Number.isFinite(row.percent) || Math.abs(row.percent - Number(percent(row.count, field.available))) > .011) throw new Error(`Inconsistent theme result for ${id}.`);
-        }
-      }
-    }
-  }
-
   function renderHero() {
-    const pros = state.data.fields.find((field) => field.id === "review_pros");
-    const cons = state.data.fields.find((field) => field.id === "review_cons");
+    const pros = state.data.fields.find((field) => field.id === "pros");
+    const cons = state.data.fields.find((field) => field.id === "cons");
     for (const [id, count, total] of [["positive", pros.sentiment.positive, pros.available], ["negative", cons.sentiment.negative, cons.available]]) {
       const value = percent(count, total);
       $("#hero-" + id).replaceChildren(document.createTextNode(value), element("span", "", "%"));
@@ -93,103 +69,80 @@
     $("#date-range").textContent = `${formatDate(state.data.meta.period.start)} — ${formatDate(state.data.meta.period.end)}`;
   }
 
-  function renderRatings() {
-    const fragment = document.createDocumentFragment();
-    for (const rating of state.data.ratings) {
-      const row = element("div", "rating-row");
-      row.tabIndex = 0;
-      row.setAttribute("aria-label", `${rating.title}: ${rating.mean.toFixed(2)} out of 5, based on ${rating.available} ratings`);
-      row.append(element("span", "", rating.title));
-      const track = element("div", "rating-track");
-      const fill = element("span", "rating-fill");
-      fill.style.width = `${rating.mean * 20}%`;
-      track.append(fill);
-      row.append(track, element("span", "rating-value", rating.mean.toFixed(2)));
-      attachTooltip(row, rating.title, `${rating.mean.toFixed(2)} / 5 · ${rating.available} rated responses`, `${rating.missing} unrated or missing. ${rating.counts.map((count, index) => `${index + 1}★: ${count}`).join(" · ")}`);
-      fragment.append(row);
-    }
-    $("#ratings-chart").replaceChildren(fragment);
-    $("#overall-mean").textContent = state.data.ratings.find((rating) => rating.id === "rating_overall").mean.toFixed(2);
+  function chartUrl(path) {
+    return `./${path}?v=${state.data.meta.sourceSha256.slice(0, 12)}`;
   }
 
   function renderThemes() {
     hideTooltip();
     const field = state.data.fields.find((item) => item.id === state.field);
-    const themeLookup = new Map(state.data.themes.map((theme) => [theme.id, theme]));
-    const rows = state.data.distributions.filter((row) => row.field === state.field && row.method === state.method).sort((a, b) => b.count - a.count || a.theme.localeCompare(b.theme));
-    const chart = $("#theme-chart");
     const fragment = document.createDocumentFragment();
-    for (const result of rows) {
-      const theme = themeLookup.get(result.theme);
+    for (const theme of field.themes) {
       const row = element("button", "theme-row");
       row.type = "button";
-      row.dataset.theme = result.theme;
-      row.classList.toggle("is-highlighted", result.theme === state.highlighted);
-      row.setAttribute("aria-label", `${theme.title}: ${result.count} of ${field.available} ${field.title.toLowerCase()} entries, ${result.percent.toFixed(1)} percent`);
+      row.dataset.theme = theme.id;
+      row.classList.toggle("is-highlighted", theme.id === state.highlighted);
+      row.setAttribute("aria-label", `${theme.title}: ${theme.count} of ${field.available} entries, ${theme.percent.toFixed(1)} percent; ${theme.assignmentPercent.toFixed(1)} percent of theme assignments`);
       const track = element("span", "theme-track");
       const fill = element("span", "theme-fill");
-      fill.style.width = `${result.percent}%`;
+      fill.style.width = `${theme.percent}%`;
+      fill.style.backgroundColor = theme.color;
       track.append(fill);
-      row.append(element("span", "theme-name", theme.title), track, element("span", "theme-value", `${result.percent.toFixed(1)}%`));
-      attachTooltip(row, theme.title, `${result.count} of ${field.available} entries · ${result.percent.toFixed(1)}%`, theme.description);
+      row.append(element("span", "theme-name", theme.title), track, element("span", "theme-value", `${theme.percent.toFixed(1)}%`));
+      attachTooltip(row, theme.title, `${theme.count}/${field.available} nonblank entries · ${theme.percent.toFixed(1)}%`,
+        `Pie share: ${theme.count}/${field.themeAssignments} theme assignments · ${theme.assignmentPercent.toFixed(1)}%. Labels come from the revised CSV.`);
       fragment.append(row);
     }
-    chart.replaceChildren(fragment);
-    chart.setAttribute("aria-label", `${methodLabels[state.method]} themes in ${field.title.toLowerCase()}`);
-    $("#theme-sample").textContent = `${field.available} nonblank entries · ${field.title}`;
-    $("#theme-note").textContent = {
-      keyword: "Share of nonblank entries matching each keyword theme. An entry can have several themes.",
-      zero_shot: "Predefined themes with zero-shot relevance ≥ 0.5. Scores and assignments are exploratory.",
-      bertopic_mapped: "Discovered topics mapped to the nine themes. Automatic mappings are provisional."
-    }[state.method];
+    if (!field.themes.length) fragment.append(element("p", "caption", "No stored theme assignments for this field."));
+    $("#theme-chart").replaceChildren(fragment);
+    $("#theme-chart").setAttribute("aria-label", `Revised Glassdoor themes in ${field.title.toLowerCase()}`);
+    $("#theme-sample").textContent = `${field.available} nonblank entries · ${field.coverage.labeled} with themes`;
     $("#theme-panel").setAttribute("aria-labelledby", `theme-tab-${state.field}`);
     for (const tab of $$("#theme-tabs [role=tab]")) {
       const selected = tab.dataset.field === state.field;
       tab.setAttribute("aria-selected", String(selected));
       tab.tabIndex = selected ? 0 : -1;
     }
-    renderTopics(field);
-  }
-
-  function renderTopics(field) {
-    function topicItem(topic) {
-      const article = element("article", "topic-item");
-      article.append(element("h4", "", topic.title), element("p", "topic-count", `${topic.count} ${topic.count === 1 ? "entry" : "entries"} assigned`));
-      const keywordText = topic.keywords.slice(0, 3).join(" · ");
-      article.append(element("p", "topic-keywords", keywordText));
-      return article;
-    }
-    $("#topic-list").replaceChildren(...field.topics.slice(0, 3).map(topicItem));
-    $("#more-topic-list").replaceChildren(...field.topics.slice(3).map(topicItem));
-    const more = $("#more-topics");
-    more.open = false;
-    more.hidden = field.topics.length <= 3;
-    more.querySelector("summary").replaceChildren(document.createTextNode(`${Math.max(0, field.topics.length - 3)} more topic groups`), element("span", "", "↗"));
-    $("#topics-title").setAttribute("aria-label", `Discovered BERTopic groups in ${field.title.toLowerCase()}`);
+    const image = $("#theme-pie");
+    image.src = chartUrl(field.charts.themes);
+    image.alt = `${field.title}: share of ${field.themeAssignments} theme assignments. ` +
+      field.themes.map((theme) => `${theme.title}: ${theme.assignmentPercent.toFixed(1)} percent`).join("; ");
+    $("#theme-pie-title").textContent = `${field.title}: assignment share.`;
+    $("#theme-pie-caption").textContent = `${field.themeAssignments} assignments across ${field.coverage.labeled} labeled entries.`;
+    $("#theme-coverage").replaceChildren(
+      element("strong", "", `${field.coverage.percent.toFixed(1)}% theme coverage`),
+      element("span", "", `${field.coverage.unlabeled} nonblank entries without a theme · ${field.missing} missing text`),
+    );
   }
 
   function renderSentiment() {
     const fragment = document.createDocumentFragment();
     for (const field of state.data.fields) {
-      const row = element("div", "sentiment-row");
-      const label = element("div", "sentiment-label");
-      label.append(element("strong", "", field.title), element("small", "", `${field.available} entries`));
-      const bar = element("div", "stacked-bar");
-      bar.setAttribute("role", "group");
-      bar.setAttribute("aria-label", `${field.title} sentiment distribution`);
-      for (const sentiment of sentiments) {
-        const count = field.sentiment[sentiment];
+      const card = element("article", "sentiment-pie-card");
+      card.append(element("h4", "", field.title), element("p", "caption", `${field.available} nonblank entries`));
+      const image = element("img", "sentiment-pie-image");
+      image.src = chartUrl(field.charts.sentiment);
+      image.width = 450;
+      image.height = 450;
+      image.loading = "lazy";
+      image.alt = `${field.title} sentiment: ` + sentiments.map((label) => `${field.sentiment[label]} ${label} (${percent(field.sentiment[label], field.available)} percent)`).join(", ");
+      card.append(image);
+      const legend = element("div", "sentiment-card-legend");
+      for (const label of sentiments) {
+        const count = field.sentiment[label];
         const value = percent(count, field.available);
-        if (!count) continue;
-        const segment = element("button", `sentiment-segment ${sentiment}`, Number(value) >= 11 ? `${value}%` : "");
-        segment.type = "button";
-        segment.style.flex = String(count);
-        segment.setAttribute("aria-label", `${field.title}: ${count} ${sentiment} entries, ${value} percent`);
-        attachTooltip(segment, `${field.title} · ${capitalize(sentiment)}`, `${count} of ${field.available} entries · ${value}%`, `${field.missing} missing ${field.missing === 1 ? "response" : "responses"} excluded from percentages.`);
-        bar.append(segment);
+        const entry = element("button", "sentiment-legend-entry");
+        entry.type = "button";
+        const dot = element("i", `legend-dot ${label}`);
+        dot.setAttribute("aria-hidden", "true");
+        entry.append(dot, element("span", "", capitalize(label)), element("strong", "", `${value}%`));
+        entry.setAttribute("aria-label", `${field.title}: ${count} ${label} entries, ${value} percent`);
+        attachTooltip(entry, `${field.title} · ${capitalize(label)}`, `${count} of ${field.available} entries · ${value}%`,
+          "This is a share of entries, not an individual model confidence score.");
+        legend.append(entry);
       }
-      row.append(label, bar, element("span", "missing-label", field.missing ? `${field.missing} missing` : "No missing text"));
-      fragment.append(row);
+      card.append(legend, element("p", "caption sentiment-missing", `${field.missing} missing text ${field.missing === 1 ? "entry" : "entries"} excluded`));
+      fragment.append(card);
     }
     $("#sentiment-chart").replaceChildren(fragment);
 
@@ -218,9 +171,9 @@
   }
 
   function renderFocusedIssues() {
-    for (const [theme, id] of [["workplace_politics", "politics-count"], ["bathroom_access", "bathroom-count"]]) {
+    for (const [theme, id] of [["workplace_politics", "politics-count"], ["physical_demand", "physical-count"]]) {
       const issue = state.data.focusedIssues[theme];
-      $(`#${id}`).textContent = `${issue.reviewCount} reviews · ${issue.fieldCount} matched fields`;
+      $(`#${id}`).textContent = `${issue.reviewCount} reviews · ${issue.fieldCount} labeled fields`;
     }
   }
 
@@ -236,7 +189,6 @@
       validateData(data);
       state.data = data;
       renderHero();
-      renderRatings();
       renderThemes();
       renderSentiment();
       renderFocusedIssues();
@@ -272,17 +224,10 @@
     renderThemes();
     tabs[next].focus();
   });
-  $("#theme-method").addEventListener("change", (event) => {
-    state.method = event.target.value;
-    state.highlighted = null;
-    if (state.data) renderThemes();
-  });
   $$("[data-focus-theme]").forEach((button) => button.addEventListener("click", () => {
     if (!state.data) return;
-    state.field = "review_cons";
-    state.method = "keyword";
-    state.highlighted = button.dataset.focusTheme;
-    $("#theme-method").value = "keyword";
+    state.field = "cons";
+    state.highlighted = state.data.focusedIssues[button.dataset.focusTheme].theme;
     renderThemes();
     $("#themes").scrollIntoView({ behavior: "smooth", block: "start" });
     const target = $$(".theme-row").find((row) => row.dataset.theme === state.highlighted);

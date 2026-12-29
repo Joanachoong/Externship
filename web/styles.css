@@ -11,7 +11,7 @@
   --forest: #203f35;
   --positive: #4d8171;
   --neutral: #b5c0bf;
-  --negative: #c57962;
+  --negative: #b86d56;
   --radius: 15px;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
   color: var(--ink);
@@ -547,4 +547,81 @@ summary::-webkit-details-marker { display: none; }
   .container { max-width: none; padding-inline: 20px; }
   .hero-visual, .sentiment-segment, .theme-fill { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
   .hero { padding-block: 25px; }
+}
+
+/* Current Glassdoor chapter: revised labels and assignment-share pies. */
+.scope-strip { display:flex; justify-content:space-between; align-items:center; gap:20px; padding-top:24px; }
+.scope-label { display:flex; align-items:center; gap:9px; font-size:.75rem; font-weight:600; letter-spacing:1.1px; }
+.research-stages { display:flex; flex-wrap:wrap; gap:12px; list-style:none; margin:0; padding:0; font-size:.75rem; color:var(--muted); }
+.research-stages li + li::before { content:"→"; margin-right:12px; color:#9da793; }
+.research-stages li[aria-current="step"] { color:var(--forest); font-weight:600; }
+.source-next { color:var(--muted); }
+.themes-layout { grid-template-columns:minmax(0,2.3fr) minmax(0,1fr); }
+.chart-axis, .theme-row { grid-template-columns:208px minmax(0,1fr) 56px; }
+.theme-row { min-height:46px; padding-block:4px; }
+.theme-name { line-height:1.5; overflow-wrap:anywhere; }
+.theme-pie-aside { min-width:0; position:sticky; top:115px; padding-top:10px; }
+.theme-pie-aside h3 { font-size:1.9rem; line-height:1.2; font-weight:500; letter-spacing:-.7px; margin-top:17px; }
+.theme-pie-aside figure { margin:20px 0; }
+.theme-pie-aside img { display:block; width:100%; height:auto; max-width:340px; margin-inline:auto; }
+.theme-pie-aside figcaption { margin-top:14px; font-size:.875rem; line-height:1.7; }
+.coverage-note { border-top:1px solid #d5ddcc; padding-block:17px; margin-top:17px; }
+.coverage-note strong { display:block; font-size:1rem; font-weight:550; margin-bottom:7px; }
+.coverage-note span { font-size:.875rem; line-height:1.7; color:var(--muted); }
+.theme-pie-aside > .caption { font-size:.8125rem; }
+.sentiment-pie-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:24px; }
+.sentiment-pie-card { min-width:0; padding:0 12px 0 0; }
+.sentiment-pie-card + .sentiment-pie-card { border-left:1px solid var(--line); padding-left:18px; }
+.sentiment-pie-card h4 { font-size:1rem; line-height:1.5; font-weight:550; min-height:48px; }
+.sentiment-pie-card > .caption { font-size:.8125rem; }
+.sentiment-pie-image { display:block; width:100%; max-width:280px; height:auto; margin:14px auto; }
+.sentiment-card-legend { display:grid; gap:3px; }
+.sentiment-legend-entry { display:flex; align-items:center; gap:7px; text-align:left; padding:9px 0; min-height:38px; background:none; font-size:.875rem; }
+.sentiment-legend-entry strong { margin-left:auto; font-size:.875rem; font-weight:550; font-variant-numeric:tabular-nums; }
+.sentiment-legend-entry:hover { color:var(--orange); }
+.sentiment-missing { border-top:1px solid var(--line); margin-top:12px; padding-top:13px; }
+@media (max-width:1100px) {
+  .chart-axis, .theme-row { grid-template-columns:178px minmax(0,1fr) 52px; }
+  .sentiment-pie-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:35px; }
+  .sentiment-pie-card:nth-child(odd) { border-left:none; padding-left:0; }
+}
+@media (max-width:850px) {
+  .themes-layout { grid-template-columns:1fr; }
+  .theme-pie-aside { display:grid; grid-template-columns:1fr 1.2fr; gap:12px 28px; position:static; }
+  .theme-pie-aside > .eyebrow { grid-column:1; }
+  .theme-pie-aside h3 { grid-column:1; margin-top:0; }
+  .theme-pie-aside figure { grid-column:2; grid-row:1 / 5; margin:0; }
+  .coverage-note { grid-column:1; margin-top:0; }
+  .theme-pie-aside > .caption { grid-column:1; }
+  .chart-axis, .theme-row { grid-template-columns:208px minmax(0,1fr) 54px; }
+}
+@media (max-width:620px) {
+  .scope-strip { display:block; padding-top:20px; }
+  .research-stages { margin-top:12px; gap:8px; }
+  .research-stages li + li::before { margin-right:8px; }
+  .scope-label { font-size:.6875rem; }
+  .research-stages { font-size:.75rem; }
+  .chart-axis, .theme-row { grid-template-columns:122px minmax(0,1fr) 46px; gap:8px; }
+  .theme-name { font-size:.8125rem; }
+  .theme-pie-aside { display:block; }
+  .theme-pie-aside figure { margin-block:20px; }
+  .theme-pie-aside img { max-width:300px; }
+  .theme-pie-aside h3 { font-size:1.8rem; margin-top:14px; }
+  .coverage-note { margin-top:16px; }
+  .sentiment-pie-card h4 { min-height:0; }
+  .sentiment-pie-grid { gap:30px 20px; }
+  .sentiment-pie-card + .sentiment-pie-card { padding-left:12px; }
+}
+@media (max-width:540px) {
+  .sentiment-pie-grid { grid-template-columns:1fr; }
+  .sentiment-pie-card, .sentiment-pie-card + .sentiment-pie-card { padding:0 0 23px; border-left:none; border-bottom:1px solid var(--line); }
+  .sentiment-pie-card:last-child { padding-bottom:0; border-bottom:none; }
+  .sentiment-pie-image { max-width:280px; }
+}
+@media (max-width:360px) {
+  .chart-axis, .theme-row { grid-template-columns:105px minmax(0,1fr) 42px; gap:6px; }
+}
+@media print {
+  .theme-pie-aside { position:static; }
+  .sentiment-pie-card { break-inside:avoid; }
 }

@@ -34,47 +34,47 @@ Reference: [Vercel static build configuration](https://vercel.com/docs/builds/co
 
 ## Refresh the analysis
 
-From the repository root, after updating and executing the analysis notebook:
+From the repository root:
 
 ```sh
 .venv-theme/bin/python web/scripts/export_analysis.py
+# Also replace the main README findings with this same report:
+.venv-theme/bin/python web/scripts/export_analysis.py --update-readme
 ```
 
-The exporter requires the project's existing NLP dependencies and cached NLTK
-resources in `.cache/nltk/`. A Python environment with `requirements.txt`
-installed can be used instead of `.venv-theme`. The exporter never downloads or
-runs transformer models and does not modify the notebook or source datasets.
+The exporter requires Matplotlib for chart rendering. It does not load NLP
+models or NLTK resources, download weights, or modify source datasets. Run the
+result notebook separately to refresh its embedded outputs after changing the CSV.
 
-It writes `data/analysis.json` using:
+It writes `web/data/analysis.json` and eight pie charts (each as PNG and SVG) using:
 
-- `data/raw/glass_reviews.csv`: dates, field availability, and ratings.
-- `src/text_engine/`: the current keyword matching implementation.
-- `data/processed/glassdoor_data_sentiment_with_theme.csv`: saved field-level
-  sentiment labels and separate-column discovered topic assignments.
-- The executed independent-column comparison cell in `src/notebook/glassdoor.ipynb`:
-  zero-shot and provisionally mapped BERTopic counts. The older pooled cache is
-  deliberately not used for these comparison charts.
+- `data/processed/theme_and_sentiment_result_glassdoor (1).csv`: revised themes,
+  saved sentiment, and text availability for pros, cons, summary, and advice.
+- `data/raw/glass_reviews.csv`: review posting dates, checked against the result IDs.
+- `src/text_engine/result_report.py`: the shared aggregation and plotting functions
+  used at the beginning of `src/notebook/glassdoor_result.ipynb`.
 
-The exporter checks review identities and text, sentiment totals, all 72 saved
-semantic distribution rows, and denominator/percentage consistency. It fails if
-the independent comparison output is missing or incomplete. Only aggregate data
-is published. Source hashes are included for tracing the input snapshot.
+The exporter validates unique review identities, sentiment labels and scores,
+and the treatment of missing text. The frontend checks aggregate totals and
+theme denominators before rendering. Only aggregate results are published;
+the CSV SHA-256 identifies the source snapshot.
 
 ## Content and interpretation
 
 - Review posting dates span **November 18, 2024 – October 23, 2025**. These are
   posting dates, not collection dates. Reading the raw ISO dates recovers all
   reviews: 29 in 2024 and 98 in 2025.
-- YouTube is described as qualitative project context. All displayed charts
-  represent Glassdoor results.
-- Theme charts default to the keyword baseline. Each field can count once toward
-  several themes. Percentages use that field's nonblank entry count.
-- The zero-shot and mapped BERTopic selectors display the saved independent-column
-  run. Topic IDs are local to each field. Automatic topic mappings remain
-  provisional; mapped zero counts do not establish that an issue is absent.
-- Topic cards show selected approximate topic assignments, not hard cluster sizes
-  or counts of unique reviewers across fields. Their short titles describe
-  exported keyword groups, and the source keywords remain visible.
+- All findings are labeled **Glassdoor only**. YouTube analysis is the next
+  chapter; overall conclusions follow both sources.
+- Theme labels come from the revised CSV, including manual pros/cons adjustments.
+  They are not presented as new keyword, zero-shot, or BERTopic predictions.
+- The four field tabs select the corresponding theme pie and bars. Pies divide
+  theme assignments; bars use nonblank entries. Multiple themes per entry are
+  allowed. All recorded themes remain included, even for small slices.
+- Unlabeled text is excluded from theme pies and shown in coverage. Coverage is
+  97.6% for pros, 98.4% for cons, 19.0% for summary, and 29.7% for advice.
+- Four sentiment pies show positive, neutral, and negative shares. Exact counts
+  are available below the charts.
 - Sentiment percentages exclude missing text. Labels describe the whole field,
   not individual themes. The existing sentiment run uses the first 512 characters.
 - The improvement section covers full-text sentiment, theme-specific sentiment,
@@ -87,7 +87,9 @@ web/
   index.html                  Page structure and content
   styles.css                  Responsive layout and visual design
   app.js                      Charts, tabs, tooltips, and navigation
+  report-data.mjs              Aggregate data validation
   assets/favicon.svg          Local site icon
+  assets/glassdoor/            Eight charts, detailed PNG + compact SVG versions
   data/analysis.json          Generated aggregate results
   scripts/export_analysis.py  Local data refresh script
   vercel.json                 Static hosting configuration

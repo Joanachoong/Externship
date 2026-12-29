@@ -1,5 +1,5 @@
 """Run the Glassdoor comparison and save local tables without rerunning old cells."""
-import json
+import argparse
 import os
 from pathlib import Path
 import sys
@@ -11,20 +11,18 @@ for name, suffix in [('HF_HOME', 'huggingface'), ('NUMBA_CACHE_DIR', 'numba'),
 sys.path.insert(0, str(ROOT / 'src'))
 
 import pandas as pd
-from text_engine.model_comparison import compare_theme_models
+from text_engine.comparison_cache import cached_compare_theme_models, save_theme_comparison
 
 if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--recompute', action='store_true',
+                        help='Explicitly run models and replace saved comparison results.')
+    args = parser.parse_args()
     data = pd.read_csv(ROOT / 'data/raw/glass_reviews.csv')
     data.rename(columns={data.columns[0]: 'review_id'}, inplace=True)
-    result = compare_theme_models(data)
     destination = ROOT / '.cache/theme_comparison'
-    destination.mkdir(parents=True, exist_ok=True)
-    for name, value in result.items():
-        if isinstance(value, pd.DataFrame):
-            # JSON preserves list/dict labels and full model scores for remapping.
-            value.to_json(destination / f'{name}.json', orient='records', indent=2)
-            value.to_csv(destination / f'{name}.csv', index=False)
-    (destination / 'metadata.json').write_text(json.dumps(result['metadata'], indent=2))
+    result = cached_compare_theme_models(data, cache_dir=destination, recompute=args.recompute)
+    save_theme_comparison(result, destination)
     print(result['metadata'])
     print(result['coverage'].to_string(index=False))
     print('Mean Jaccard on nonempty label unions:', result['agreement'].jaccard.mean())

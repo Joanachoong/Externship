@@ -1,125 +1,111 @@
 # Amazon Glassdoor Review Analysis
 
-This project analyzes employee reviews of Amazon fulfillment centers using
-ratings, review text, theme classification, and sentiment analysis.
+Part of **Amazon Externship**.
 
-## Dataset overview
+This project examines employee experiences at Amazon fulfillment centers through review text, theme labels, and sentiment analysis.
 
-The current raw Glassdoor dataset contains **127 reviews**:
+## Source and scope
 
-- **29 reviews from 2024**
-- **98 reviews from 2025**
+The current findings come from [glassdoor_result.ipynb](src/notebook/glassdoor_result.ipynb) and [the revised Glassdoor CSV](<data/processed/theme_and_sentiment_result_glassdoor (1).csv>). Pros and cons theme labels include manual adjustments; sentiment labels and scores are the saved Cardiff model results.
 
-![Rating overall in 2024 and 2025](image-1.png)
+The 127 public Glassdoor reviews were posted from **2024-11-18 to 2025-10-23** (29 in 2024, 98 in 2025). These are posting dates, not collection dates.
 
-The text analysis examines four review fields:
+## Glassdoor results
 
-- `review_pros`
-- `review_cons`
-- `summary`
-- `advice_to_management`
+**Glassdoor only:** 127 reviews, 417 nonblank text fields, and 91 missing fields. YouTube analysis and the combined conclusions are the next stages; they are not included here.
 
-## Rating findings
+### Sentiment
 
-The overall rating distribution is relatively positive, with most rated reviews
-falling between 3 and 5 stars. However, the detailed categories show more
-mixed employee experiences:
+Percentages exclude missing text in each field.
 
-- Compensation and benefits are a relative strength.
-- Senior leadership, work-life balance, culture values, and diversity and
-  inclusion show substantial low or unrated responses.
-- Career opportunities and work-life balance are less consistently positive
-  than the overall rating suggests.
+| Field | Positive | Neutral | Negative | Missing text |
+| --- | ---: | ---: | ---: | ---: |
+| Pros | 81 (63.8%) | 38 (29.9%) | 8 (6.3%) | 0 |
+| Cons | 5 (3.9%) | 35 (27.6%) | 87 (68.5%) | 0 |
+| Summary | 49 (38.9%) | 50 (39.7%) | 27 (21.4%) | 1 |
+| Advice to management | 12 (32.4%) | 12 (32.4%) | 13 (35.1%) | 90 |
 
-![Rating distributions across all seven categories](![Rating dsitrubution](image.png))
+### Themes
 
-## Review-theme findings
+The counts below use the supplied labels, including your manual pros/cons revisions. Entry percentages count each theme at most once per field. A field may have multiple themes.
 
-### Cons
+- **Pros:** **Compensation & Benefits** — 77/127 entries (60.6%); **Praise & Positive Signals** — 59/127 entries (46.5%); **Scheduling Issues** — 25/127 entries (19.7%).
+- **Cons:** **High-Velocity Physical Strain & Injury Risk** — 30/127 entries (23.6%); **Scheduling Issues** — 22/127 entries (17.3%); **Workplace Politics, Favoritism & Bias** — 20/127 entries (15.7%).
+- **Summary:** **Compensation & Benefits** — 18/126 entries (14.3%); **Praise & Positive Signals** — 4/126 entries (3.2%); **Surveillance-Driven Micromanagement** — 2/126 entries (1.6%); **Workplace Politics, Favoritism & Bias** — 2/126 entries (1.6%).
+- **Advice to management:** **Workplace Politics, Favoritism & Bias** — 3/37 entries (8.1%); **Compensation & Benefits** — 2/37 entries (5.4%); **High-Velocity Physical Strain & Injury Risk** — 2/37 entries (5.4%); **Management Support & Communication** — 2/37 entries (5.4%); **Training Gaps** — 2/37 entries (5.4%).
 
-The most recurring concerns in `review_cons` are:
+### Theme coverage
 
-- Schedule and flexibility
-- Physical demands and fatigue
-- Workplace culture and relationships
-- Management and leadership
+| Field | Nonblank text | With a theme | Without a theme | Coverage | Theme assignments |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Pros | 127 | 124 | 3 | 97.6% | 204 |
+| Cons | 127 | 125 | 2 | 98.4% | 188 |
+| Summary | 126 | 24 | 102 | 19.0% | 29 |
+| Advice to management | 37 | 11 | 26 | 29.7% | 15 |
 
-These findings suggest that positive overall ratings do not fully represent
-the day-to-day experience of employees working in physically demanding,
-high-pressure environments.
+**Reading the charts:** sentiment pies show the share of nonblank entries. Theme pies show the share of all theme assignments, not the percentage of reviews. Unlabeled text and missing text are reported separately, outside the theme pie.
 
-### Pros
+**Interpretation:** pros are predominantly positive and frequently mention pay/benefits. Cons are predominantly negative; physical strain, scheduling, and politics are the leading stored themes. Summaries are mostly neutral or positive. Advice sentiment is mixed, and only a small subset of advice has recorded themes. The low theme coverage for summary and advice limits conclusions from their theme pies.
 
-The strongest positive themes in `review_pros` are:
+## All stored theme counts
 
-- Pay and benefits
-- Schedule and flexibility
-- Workplace culture and coworkers
+Counts below are per nonblank text field. They are multi-label assignments, so column totals can exceed the number of entries.
 
-The contrast between pros and cons is especially clear for schedule
-flexibility. It appears in both categories, indicating that scheduling
-experiences vary substantially by site, role, shift, or employee situation
-rather than being uniformly positive or negative.
+| Theme | Pros | Cons | Summary | Advice |
+| --- | ---: | ---: | ---: | ---: |
+| Bathroom Access & Break Restrictions | 0 | 2 | 0 | 0 |
+| Compensation & Benefits | 77 | 16 | 18 | 2 |
+| Emotional Tone & Voice | 2 | 10 | 0 | 0 |
+| General job drawbacks (unspecified) | 0 | 2 | 0 | 0 |
+| High-Velocity Physical Strain & Injury Risk | 5 | 30 | 1 | 2 |
+| Management Support & Communication | 4 | 16 | 1 | 2 |
+| No stated cons | 0 | 4 | 0 | 0 |
+| Operational Inflexibility & Burnout | 7 | 17 | 0 | 0 |
+| PA Advancement / Promotion Bottleneck | 1 | 5 | 0 | 1 |
+| Praise & Positive Signals | 59 | 1 | 4 | 0 |
+| Safety & Injury Reporting | 0 | 1 | 0 | 0 |
+| Scheduling Issues | 25 | 22 | 0 | 0 |
+| Surveillance-Driven Micromanagement | 2 | 11 | 2 | 1 |
+| Temporary vs. Long-Term Career | 8 | 15 | 0 | 1 |
+| Training Gaps | 8 | 3 | 1 | 2 |
+| Work Conditions (Physical) | 4 | 13 | 0 | 1 |
+| Workplace Politics, Favoritism & Bias | 2 | 20 | 2 | 3 |
 
-### Summary
+## Pie charts
 
-Across the rating and text results, Amazon appears to provide comparatively
-strong compensation and benefits while presenting recurring challenges related
-to physical workload, management, leadership, and workplace culture.
+The notebook begins with the results summary and eight pie charts: sentiment and theme assignment share for each field. The same data and colors are used in the website.
 
-Schedule flexibility should be interpreted as context-dependent: it appears
-among both positive and negative experiences, with the current theme summary
-showing approximately **26% in pros and 26% in cons**.
+| Field | Sentiment | Theme assignment share |
+| --- | --- | --- |
+| Pros | [Chart](web/assets/glassdoor/pros-sentiment.png) | [Chart](web/assets/glassdoor/pros-themes.png) |
+| Cons | [Chart](web/assets/glassdoor/cons-sentiment.png) | [Chart](web/assets/glassdoor/cons-themes.png) |
+| Summary | [Chart](web/assets/glassdoor/summary-sentiment.png) | [Chart](web/assets/glassdoor/summary-themes.png) |
+| Advice to management | [Chart](web/assets/glassdoor/advice_to_management-sentiment.png) | [Chart](web/assets/glassdoor/advice_to_management-themes.png) |
 
-### Advice to management
+## Current limitations
 
-The `advice_to_management` field contains **37 nonblank reviews**. The most
-common recommendations focus on:
+- Summary and advice theme labeling is incomplete; their pies summarize recorded assignments only.
+- A missing theme can reflect missing text, an unclear/placeholder entry, or no applicable stored label. It is not automatically a model error.
+- Sentiment is predicted for a whole field, not independently for every theme. The existing run used the first 512 characters.
+- Selected-class scores are model confidence scores, not verified accuracy. This report is not a new human-versus-model accuracy benchmark.
+- These public reviews describe the sample; they do not establish causes of turnover or represent all Amazon employees.
 
-- Improving management support and communication
-- Treating employees fairly and respectfully
-- Addressing workplace culture and interpersonal issues
-- Providing more consistent leadership
-- Improving scheduling and workload conditions
+## Next stages
 
-## Focused workplace issues
+1. Analyze the YouTube material separately.
+2. Compare Glassdoor and YouTube findings, respecting their different sources and units.
+3. Write the overall findings and recommendations after both analyses are complete.
 
-The project also includes focused theme detection for:
+## Reproduce and view
 
-- `workplace_politics`: favoritism, bias, nepotism, partiality, unfair
-  treatment, and retaliation
-- `bathroom_access`: restricted or denied bathroom breaks, bathroom monitoring,
-  and inadequate restroom access
+```sh
+.venv-theme/bin/python web/scripts/export_analysis.py --update-readme
+python3 -m http.server 4173 --bind 127.0.0.1 --directory web
+```
 
-These focused themes are scanned across all four review text columns to show
-which fields contain each issue.
+This rebuilds aggregate website data and the eight chart assets from the revised CSV. The README is replaced only when `--update-readme` is supplied. No model inference is run.
 
-## Analysis pipeline
-
-The repository includes:
-
-- Rule-based keyword theme matching
-- Word and bigram frequency analysis
-- Zero-shot multilingual NLI classification
-- BERTopic topic discovery using sentence embeddings, UMAP, HDBSCAN, and
-  c-TF-IDF
-- Sentiment and rating analysis
-
-BERTopic is used for discovering emerging topics, while the configured theme
-vocabulary provides interpretable categories for targeted analysis. Sentiment
-analysis across all four text columns is planned as the next stage of the
-project.
-
-## Repository structure
-
-- [data/](data/) — raw and processed datasets
-- [src/text_engine/](src/text_engine/) — cleaning, themes, plots, and models
-- [src/notebook/glassdoor.ipynb](src/notebook/glassdoor.ipynb) — main analysis notebook
-- [docs/](docs/) — supporting analysis and figures
-- [requirements.txt](requirements.txt) — Python dependencies
-
-## Responsible use
-
-The dataset is based on publicly available Glassdoor and YouTube sources. It
-represents reported employee experiences and should not be treated as a
-complete or unbiased measurement of all Amazon workplaces.
+- [Result notebook](src/notebook/glassdoor_result.ipynb): current Glassdoor results, charts, and full tables.
+- [Analysis notebook](src/notebook/glassdoor.ipynb): exploratory work, model comparisons, and manual-review tools.
+- [Website](web/README.md): frontend preview and Vercel setup.
+- [Text engine](src/text_engine/): processing, comparison, evaluation, and reporting helpers.
